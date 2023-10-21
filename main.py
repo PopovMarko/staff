@@ -4,6 +4,7 @@ from PySide6.QtWidgets import QApplication
 
 from connections import Database
 from views import MainWindow
+from family import FamilyWindow
 
 class Staff ():
     def __init__(self):
@@ -16,5 +17,12 @@ if __name__ == '__main__':
     app = QApplication(sys.argv)
     main_app = Staff()
     main_app.mwindow.show()
+
+
+    """debug section"""
+    
+    family_window = FamilyWindow()
+    family_window.add_new_family()
+    family_window.show()
 
     sys.exit(app.exec())

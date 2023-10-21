@@ -150,6 +150,8 @@ class Database ():
                   FOREIGN KEY (person_id) REFERENCES person (id)
                   );""")
 
+        query.exec("""pragma FOREIGN_KEYS = ON""")
+
 
 if __name__ == '__main__':
     d = Database()
