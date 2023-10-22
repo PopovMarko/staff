@@ -11,7 +11,8 @@ class Database ():
         query = QtSql.QSqlQuery()
         query.exec("""
                    CREATE TABLE IF NOT EXISTS staff (
-                   id TEXT PRIMARY KEY, name TEXT,
+                   id TEXT PRIMARY KEY, 
+                   name TEXT,
                    full_name TEXT,
                    tariff TEXT,
                    vos_code TEXT,
@@ -28,6 +29,7 @@ class Database ():
                    surname TEXT,
                    last_name TEXT,
                    rank TEXT,
+                   callsign TEXT,
                    military_id INTEGER,
                    combatant_id INTEGER,
                    rank_order INTEGER,
@@ -43,6 +45,7 @@ class Database ():
                    sex TEXT,
                    relocation_order INTEGER,
                    blood_type TEXT, 
+                   person_photo BLOB,
                    FOREIGN KEY (military_id) REFERENCES military_id (id),
                    FOREIGN KEY (combatant_id) REFERENCES combatant_id (id),
                    FOREIGN KEY (rank_order) REFERENCES orders (id),
@@ -88,6 +91,7 @@ class Database ():
         query.exec("""
                    CREATE TABLE IF NOT EXISTS combatant_id (
                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                   serial TEXT,
                    number TEXT,
                    issue_date DATE  
                    );""")
@@ -150,7 +154,7 @@ class Database ():
                   FOREIGN KEY (person_id) REFERENCES person (id)
                   );""")
 
-        query.exec("""pragma FOREIGN_KEYS = ON""")
+        query.exec("""pragma FOREIGN_KEYS = ON;""")
 
 
 if __name__ == '__main__':
