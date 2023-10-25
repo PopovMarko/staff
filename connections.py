@@ -4,7 +4,7 @@ from PySide6 import QtSql
 
 class Database ():
 
-    def create_connection (self):
+    def create_connection(self):
         db = QtSql.QSqlDatabase.addDatabase('QSQLITE')
         db.setDatabaseName('staff.db')
         db.open()
@@ -155,11 +155,6 @@ class Database ():
                   );""")
 
         query.exec("""pragma FOREIGN_KEYS = ON;""")
+        query.exec("""pragma case_sensitive_like = OFF;""")
 
-
-if __name__ == '__main__':
-    d = Database()
-    d.create_connection()
-
-        
 

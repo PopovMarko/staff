@@ -1,0 +1,465 @@
+# -*- coding: utf-8 -*-
+
+################################################################################
+## Form generated from reading UI file 'person_windowOdLadF.ui'
+##
+## Created by: Qt User Interface Compiler version 6.6.0
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
+
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
+    QFont, QFontDatabase, QGradient, QIcon,
+    QImage, QKeySequence, QLinearGradient, QPainter,
+    QPalette, QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QApplication, QDialog, QFrame, QGridLayout,
+    QHBoxLayout, QHeaderView, QLabel, QSizePolicy,
+    QSpacerItem, QTabWidget, QTableView, QTextBrowser,
+    QToolBox, QVBoxLayout, QWidget)
+
+class Ui_person_Dialog(object):
+    def setupUi(self, person_Dialog):
+        if not person_Dialog.objectName():
+            person_Dialog.setObjectName(u"person_Dialog")
+        person_Dialog.resize(906, 686)
+        self.gridLayout_2 = QGridLayout(person_Dialog)
+        self.gridLayout_2.setObjectName(u"gridLayout_2")
+        self.gridLayout = QGridLayout()
+        self.gridLayout.setObjectName(u"gridLayout")
+        self.frame_3 = QFrame(person_Dialog)
+        self.frame_3.setObjectName(u"frame_3")
+        sizePolicy = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.Preferred)
+        sizePolicy.setHorizontalStretch(12)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.frame_3.sizePolicy().hasHeightForWidth())
+        self.frame_3.setSizePolicy(sizePolicy)
+        self.frame_3.setFrameShape(QFrame.Panel)
+        self.frame_3.setFrameShadow(QFrame.Raised)
+        self.frame_3.setLineWidth(3)
+        self.horizontalLayout_2 = QHBoxLayout(self.frame_3)
+        self.horizontalLayout_2.setObjectName(u"horizontalLayout_2")
+        self.toolBox_2 = QToolBox(self.frame_3)
+        self.toolBox_2.setObjectName(u"toolBox_2")
+        sizePolicy1 = QSizePolicy(QSizePolicy.Preferred, QSizePolicy.Preferred)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.toolBox_2.sizePolicy().hasHeightForWidth())
+        self.toolBox_2.setSizePolicy(sizePolicy1)
+        self.page_5 = QWidget()
+        self.page_5.setObjectName(u"page_5")
+        self.page_5.setGeometry(QRect(0, 0, 368, 494))
+        self.verticalLayout_2 = QVBoxLayout(self.page_5)
+        self.verticalLayout_2.setObjectName(u"verticalLayout_2")
+        self.gridLayout_4 = QGridLayout()
+        self.gridLayout_4.setObjectName(u"gridLayout_4")
+        self.label_5 = QLabel(self.page_5)
+        self.label_5.setObjectName(u"label_5")
+
+        self.gridLayout_4.addWidget(self.label_5, 0, 0, 1, 1)
+
+        self.label_11 = QLabel(self.page_5)
+        self.label_11.setObjectName(u"label_11")
+
+        self.gridLayout_4.addWidget(self.label_11, 0, 1, 1, 1)
+
+        self.label_6 = QLabel(self.page_5)
+        self.label_6.setObjectName(u"label_6")
+
+        self.gridLayout_4.addWidget(self.label_6, 1, 0, 1, 1)
+
+        self.label_12 = QLabel(self.page_5)
+        self.label_12.setObjectName(u"label_12")
+
+        self.gridLayout_4.addWidget(self.label_12, 1, 1, 1, 1)
+
+        self.label_8 = QLabel(self.page_5)
+        self.label_8.setObjectName(u"label_8")
+
+        self.gridLayout_4.addWidget(self.label_8, 2, 0, 1, 1)
+
+        self.label_10 = QLabel(self.page_5)
+        self.label_10.setObjectName(u"label_10")
+
+        self.gridLayout_4.addWidget(self.label_10, 3, 0, 1, 1)
+
+        self.label_14 = QLabel(self.page_5)
+        self.label_14.setObjectName(u"label_14")
+
+        self.gridLayout_4.addWidget(self.label_14, 3, 1, 1, 1)
+
+        self.textBrowser = QTextBrowser(self.page_5)
+        self.textBrowser.setObjectName(u"textBrowser")
+        sizePolicy2 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
+        sizePolicy2.setHorizontalStretch(0)
+        sizePolicy2.setVerticalStretch(0)
+        sizePolicy2.setHeightForWidth(self.textBrowser.sizePolicy().hasHeightForWidth())
+        self.textBrowser.setSizePolicy(sizePolicy2)
+
+        self.gridLayout_4.addWidget(self.textBrowser, 2, 1, 1, 1)
+
+
+        self.verticalLayout_2.addLayout(self.gridLayout_4)
+
+        self.verticalSpacer_2 = QSpacerItem(20, 189, QSizePolicy.Minimum, QSizePolicy.Expanding)
+
+        self.verticalLayout_2.addItem(self.verticalSpacer_2)
+
+        self.toolBox_2.addItem(self.page_5, u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a")
+        self.page_7 = QWidget()
+        self.page_7.setObjectName(u"page_7")
+        self.verticalLayout_3 = QVBoxLayout(self.page_7)
+        self.verticalLayout_3.setObjectName(u"verticalLayout_3")
+        self.gridLayout_5 = QGridLayout()
+        self.gridLayout_5.setObjectName(u"gridLayout_5")
+        self.label_13 = QLabel(self.page_7)
+        self.label_13.setObjectName(u"label_13")
+
+        self.gridLayout_5.addWidget(self.label_13, 0, 0, 1, 1)
+
+        self.label_15 = QLabel(self.page_7)
+        self.label_15.setObjectName(u"label_15")
+
+        self.gridLayout_5.addWidget(self.label_15, 0, 1, 1, 1)
+
+        self.label_16 = QLabel(self.page_7)
+        self.label_16.setObjectName(u"label_16")
+
+        self.gridLayout_5.addWidget(self.label_16, 1, 0, 1, 1)
+
+        self.label_17 = QLabel(self.page_7)
+        self.label_17.setObjectName(u"label_17")
+
+        self.gridLayout_5.addWidget(self.label_17, 1, 1, 1, 1)
+
+        self.label_18 = QLabel(self.page_7)
+        self.label_18.setObjectName(u"label_18")
+
+        self.gridLayout_5.addWidget(self.label_18, 2, 0, 1, 1)
+
+        self.label_19 = QLabel(self.page_7)
+        self.label_19.setObjectName(u"label_19")
+
+        self.gridLayout_5.addWidget(self.label_19, 3, 0, 1, 1)
+
+        self.label_20 = QLabel(self.page_7)
+        self.label_20.setObjectName(u"label_20")
+
+        self.gridLayout_5.addWidget(self.label_20, 3, 1, 1, 1)
+
+        self.textBrowser_2 = QTextBrowser(self.page_7)
+        self.textBrowser_2.setObjectName(u"textBrowser_2")
+        sizePolicy2.setHeightForWidth(self.textBrowser_2.sizePolicy().hasHeightForWidth())
+        self.textBrowser_2.setSizePolicy(sizePolicy2)
+
+        self.gridLayout_5.addWidget(self.textBrowser_2, 2, 1, 1, 1)
+
+
+        self.verticalLayout_3.addLayout(self.gridLayout_5)
+
+        self.verticalSpacer_3 = QSpacerItem(20, 40, QSizePolicy.Minimum, QSizePolicy.Expanding)
+
+        self.verticalLayout_3.addItem(self.verticalSpacer_3)
+
+        self.toolBox_2.addItem(self.page_7, u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442")
+        self.page_8 = QWidget()
+        self.page_8.setObjectName(u"page_8")
+        self.toolBox_2.addItem(self.page_8, u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414")
+        self.page_6 = QWidget()
+        self.page_6.setObjectName(u"page_6")
+        self.page_6.setGeometry(QRect(0, 0, 212, 494))
+        self.toolBox_2.addItem(self.page_6, u"\u0406\u041f\u041d")
+
+        self.horizontalLayout_2.addWidget(self.toolBox_2)
+
+
+        self.gridLayout.addWidget(self.frame_3, 0, 2, 2, 1)
+
+        self.frame_4 = QFrame(person_Dialog)
+        self.frame_4.setObjectName(u"frame_4")
+        sizePolicy3 = QSizePolicy(QSizePolicy.Preferred, QSizePolicy.Preferred)
+        sizePolicy3.setHorizontalStretch(15)
+        sizePolicy3.setVerticalStretch(0)
+        sizePolicy3.setHeightForWidth(self.frame_4.sizePolicy().hasHeightForWidth())
+        self.frame_4.setSizePolicy(sizePolicy3)
+        self.frame_4.setFrameShape(QFrame.Panel)
+        self.frame_4.setFrameShadow(QFrame.Raised)
+        self.frame_4.setLineWidth(3)
+        self.horizontalLayout_4 = QHBoxLayout(self.frame_4)
+        self.horizontalLayout_4.setObjectName(u"horizontalLayout_4")
+        self.tabWidget = QTabWidget(self.frame_4)
+        self.tabWidget.setObjectName(u"tabWidget")
+        self.tabWidget.setElideMode(Qt.ElideRight)
+        self.tab = QWidget()
+        self.tab.setObjectName(u"tab")
+        self.horizontalLayout_5 = QHBoxLayout(self.tab)
+        self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
+        self.toolBox = QToolBox(self.tab)
+        self.toolBox.setObjectName(u"toolBox")
+        self.toolBox.setLayoutDirection(Qt.LeftToRight)
+        self.page = QWidget()
+        self.page.setObjectName(u"page")
+        self.page.setGeometry(QRect(0, 0, 390, 184))
+        self.horizontalLayout_6 = QHBoxLayout(self.page)
+        self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
+        self.tableView = QTableView(self.page)
+        self.tableView.setObjectName(u"tableView")
+
+        self.horizontalLayout_6.addWidget(self.tableView)
+
+        self.toolBox.addItem(self.page, u"\u041f\u0440\u043e \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u043d\u0430 \u043f\u043e\u0441\u0430\u0434\u0443")
+        self.page_3 = QWidget()
+        self.page_3.setObjectName(u"page_3")
+        self.toolBox.addItem(self.page_3, u"\u041f\u0440\u043e \u043f\u0440\u0438\u0441\u0432\u043e\u0454\u043d\u043d\u044f \u0432\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u043e\u0433\u043e \u0437\u0432\u0430\u043d\u043d\u044f")
+        self.page_4 = QWidget()
+        self.page_4.setObjectName(u"page_4")
+        self.toolBox.addItem(self.page_4, u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f")
+        self.page_2 = QWidget()
+        self.page_2.setObjectName(u"page_2")
+        self.page_2.setGeometry(QRect(0, 0, 390, 101))
+        self.toolBox.addItem(self.page_2, u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f")
+
+        self.horizontalLayout_5.addWidget(self.toolBox)
+
+        self.tabWidget.addTab(self.tab, "")
+        self.tab_4 = QWidget()
+        self.tab_4.setObjectName(u"tab_4")
+        self.horizontalLayout_3 = QHBoxLayout(self.tab_4)
+        self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
+        self.tableView_2 = QTableView(self.tab_4)
+        self.tableView_2.setObjectName(u"tableView_2")
+
+        self.horizontalLayout_3.addWidget(self.tableView_2)
+
+        self.tabWidget.addTab(self.tab_4, "")
+        self.tab_2 = QWidget()
+        self.tab_2.setObjectName(u"tab_2")
+        self.tabWidget.addTab(self.tab_2, "")
+        self.tab_3 = QWidget()
+        self.tab_3.setObjectName(u"tab_3")
+        self.tabWidget.addTab(self.tab_3, "")
+        self.tab_7 = QWidget()
+        self.tab_7.setObjectName(u"tab_7")
+        self.tabWidget.addTab(self.tab_7, "")
+        self.tab_5 = QWidget()
+        self.tab_5.setObjectName(u"tab_5")
+        self.tabWidget.addTab(self.tab_5, "")
+        self.tab_6 = QWidget()
+        self.tab_6.setObjectName(u"tab_6")
+        self.tabWidget.addTab(self.tab_6, "")
+
+        self.horizontalLayout_4.addWidget(self.tabWidget)
+
+
+        self.gridLayout.addWidget(self.frame_4, 1, 0, 1, 2)
+
+        self.frame = QFrame(person_Dialog)
+        self.frame.setObjectName(u"frame")
+        sizePolicy4 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.MinimumExpanding)
+        sizePolicy4.setHorizontalStretch(0)
+        sizePolicy4.setVerticalStretch(0)
+        sizePolicy4.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
+        self.frame.setSizePolicy(sizePolicy4)
+        self.frame.setMinimumSize(QSize(0, 0))
+        self.frame.setFrameShape(QFrame.Panel)
+        self.frame.setFrameShadow(QFrame.Raised)
+        self.frame.setLineWidth(3)
+        self.horizontalLayout_7 = QHBoxLayout(self.frame)
+        self.horizontalLayout_7.setObjectName(u"horizontalLayout_7")
+        self.label_person_photo = QLabel(self.frame)
+        self.label_person_photo.setObjectName(u"label_person_photo")
+        self.label_person_photo.setAlignment(Qt.AlignCenter)
+
+        self.horizontalLayout_7.addWidget(self.label_person_photo)
+
+
+        self.gridLayout.addWidget(self.frame, 0, 0, 1, 1)
+
+        self.frame_2 = QFrame(person_Dialog)
+        self.frame_2.setObjectName(u"frame_2")
+        self.frame_2.setMinimumSize(QSize(0, 0))
+        self.frame_2.setStyleSheet(u"font times new roman 18")
+        self.frame_2.setFrameShape(QFrame.Panel)
+        self.frame_2.setFrameShadow(QFrame.Raised)
+        self.frame_2.setLineWidth(3)
+        self.verticalLayout = QVBoxLayout(self.frame_2)
+        self.verticalLayout.setObjectName(u"verticalLayout")
+        self.label_staff_name = QLabel(self.frame_2)
+        self.label_staff_name.setObjectName(u"label_staff_name")
+
+        self.verticalLayout.addWidget(self.label_staff_name)
+
+        self.label_person_rank = QLabel(self.frame_2)
+        self.label_person_rank.setObjectName(u"label_person_rank")
+
+        self.verticalLayout.addWidget(self.label_person_rank)
+
+        self.horizontalLayout = QHBoxLayout()
+        self.horizontalLayout.setObjectName(u"horizontalLayout")
+        self.label_person_last_name = QLabel(self.frame_2)
+        self.label_person_last_name.setObjectName(u"label_person_last_name")
+        sizePolicy5 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Preferred)
+        sizePolicy5.setHorizontalStretch(0)
+        sizePolicy5.setVerticalStretch(0)
+        sizePolicy5.setHeightForWidth(self.label_person_last_name.sizePolicy().hasHeightForWidth())
+        self.label_person_last_name.setSizePolicy(sizePolicy5)
+        font = QFont()
+        font.setFamilies([u"Times New Roman"])
+        font.setPointSize(18)
+        font.setBold(True)
+        font.setItalic(False)
+        self.label_person_last_name.setFont(font)
+
+        self.horizontalLayout.addWidget(self.label_person_last_name)
+
+        self.label_person_name = QLabel(self.frame_2)
+        self.label_person_name.setObjectName(u"label_person_name")
+        sizePolicy5.setHeightForWidth(self.label_person_name.sizePolicy().hasHeightForWidth())
+        self.label_person_name.setSizePolicy(sizePolicy5)
+        font1 = QFont()
+        font1.setFamilies([u"Times New Roman"])
+        font1.setPointSize(18)
+        font1.setBold(True)
+        self.label_person_name.setFont(font1)
+
+        self.horizontalLayout.addWidget(self.label_person_name)
+
+        self.label_person_surname = QLabel(self.frame_2)
+        self.label_person_surname.setObjectName(u"label_person_surname")
+        sizePolicy5.setHeightForWidth(self.label_person_surname.sizePolicy().hasHeightForWidth())
+        self.label_person_surname.setSizePolicy(sizePolicy5)
+        self.label_person_surname.setFont(font1)
+
+        self.horizontalLayout.addWidget(self.label_person_surname)
+
+
+        self.verticalLayout.addLayout(self.horizontalLayout)
+
+        self.gridLayout_3 = QGridLayout()
+        self.gridLayout_3.setObjectName(u"gridLayout_3")
+        self.label = QLabel(self.frame_2)
+        self.label.setObjectName(u"label")
+        self.label.setLayoutDirection(Qt.LeftToRight)
+
+        self.gridLayout_3.addWidget(self.label, 0, 0, 1, 1)
+
+        self.label_2 = QLabel(self.frame_2)
+        self.label_2.setObjectName(u"label_2")
+
+        self.gridLayout_3.addWidget(self.label_2, 2, 0, 1, 1)
+
+        self.label_person_bloodtype = QLabel(self.frame_2)
+        self.label_person_bloodtype.setObjectName(u"label_person_bloodtype")
+
+        self.gridLayout_3.addWidget(self.label_person_bloodtype, 3, 1, 1, 1)
+
+        self.label_person_birth_date = QLabel(self.frame_2)
+        self.label_person_birth_date.setObjectName(u"label_person_birth_date")
+
+        self.gridLayout_3.addWidget(self.label_person_birth_date, 1, 1, 1, 1)
+
+        self.label_9 = QLabel(self.frame_2)
+        self.label_9.setObjectName(u"label_9")
+
+        self.gridLayout_3.addWidget(self.label_9, 3, 0, 1, 1)
+
+        self.label_person_callsign = QLabel(self.frame_2)
+        self.label_person_callsign.setObjectName(u"label_person_callsign")
+
+        self.gridLayout_3.addWidget(self.label_person_callsign, 0, 1, 1, 1)
+
+        self.label_7 = QLabel(self.frame_2)
+        self.label_7.setObjectName(u"label_7")
+
+        self.gridLayout_3.addWidget(self.label_7, 1, 0, 1, 1)
+
+        self.label_person_tel = QLabel(self.frame_2)
+        self.label_person_tel.setObjectName(u"label_person_tel")
+
+        self.gridLayout_3.addWidget(self.label_person_tel, 2, 1, 1, 1)
+
+        self.label_3 = QLabel(self.frame_2)
+        self.label_3.setObjectName(u"label_3")
+
+        self.gridLayout_3.addWidget(self.label_3, 4, 0, 1, 1)
+
+        self.label_person_sex = QLabel(self.frame_2)
+        self.label_person_sex.setObjectName(u"label_person_sex")
+
+        self.gridLayout_3.addWidget(self.label_person_sex, 4, 1, 1, 1)
+
+
+        self.verticalLayout.addLayout(self.gridLayout_3)
+
+        self.verticalSpacer = QSpacerItem(20, 40, QSizePolicy.Minimum, QSizePolicy.Expanding)
+
+        self.verticalLayout.addItem(self.verticalSpacer)
+
+
+        self.gridLayout.addWidget(self.frame_2, 0, 1, 1, 1)
+
+
+        self.gridLayout_2.addLayout(self.gridLayout, 0, 0, 1, 1)
+
+
+        self.retranslateUi(person_Dialog)
+
+        self.toolBox_2.setCurrentIndex(0)
+        self.tabWidget.setCurrentIndex(1)
+        self.toolBox.setCurrentIndex(0)
+
+
+        QMetaObject.connectSlotsByName(person_Dialog)
+    # setupUi
+
+    def retranslateUi(self, person_Dialog):
+        person_Dialog.setWindowTitle(QCoreApplication.translate("person_Dialog", u"Dialog", None))
+        self.label_5.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0435\u0440\u0456\u044f ", None))
+        self.label_11.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_6.setText(QCoreApplication.translate("person_Dialog", u"\u041d\u043e\u043c\u0435\u0440", None))
+        self.label_12.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_8.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043d\u0438\u0439", None))
+        self.label_10.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u0432\u0438\u0434\u0430\u0447\u0438", None))
+        self.label_14.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_5), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a", None))
+        self.label_13.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0435\u0440\u0456\u044f ", None))
+        self.label_15.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_16.setText(QCoreApplication.translate("person_Dialog", u"\u041d\u043e\u043c\u0435\u0440", None))
+        self.label_17.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_18.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043d\u0438\u0439", None))
+        self.label_19.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u0432\u0438\u0434\u0430\u0447\u0438", None))
+        self.label_20.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_7), QCoreApplication.translate("person_Dialog", u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442", None))
+        self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_8), QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414", None))
+        self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_6), QCoreApplication.translate("person_Dialog", u"\u0406\u041f\u041d", None))
+        self.toolBox.setItemText(self.toolBox.indexOf(self.page), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u043d\u0430 \u043f\u043e\u0441\u0430\u0434\u0443", None))
+        self.toolBox.setItemText(self.toolBox.indexOf(self.page_3), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0438\u0441\u0432\u043e\u0454\u043d\u043d\u044f \u0432\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u043e\u0433\u043e \u0437\u0432\u0430\u043d\u043d\u044f", None))
+        self.toolBox.setItemText(self.toolBox.indexOf(self.page_4), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f", None))
+        self.toolBox.setItemText(self.toolBox.indexOf(self.page_2), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab), QCoreApplication.translate("person_Dialog", u"\u041d\u0430\u043a\u0430\u0437\u0438", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_4), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0434\u0440\u044f\u0434\u0436\u0435\u043d\u043d\u044f", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_2), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0434\u043f\u0443\u0441\u0442\u043a\u0438", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_3), QCoreApplication.translate("person_Dialog", u"\u041b\u0456\u043a\u0443\u0432\u0430\u043d\u043d\u044f", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_7), QCoreApplication.translate("person_Dialog", u"\u041e\u0441\u0432\u0456\u0442\u0430", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_5), QCoreApplication.translate("person_Dialog", u"\u0420\u043e\u0434\u0438\u043d\u0430", None))
+        self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_6), QCoreApplication.translate("person_Dialog", u"\u041d\u0430\u0433\u043e\u0440\u043e\u0434\u0438", None))
+        self.label_person_photo.setText(QCoreApplication.translate("person_Dialog", u"\u0424\u041e\u0422\u041e", None))
+        self.label_staff_name.setText(QCoreApplication.translate("person_Dialog", u"\u043a\u043e\u043c\u0430\u043d\u0434\u0438\u0440 \u0440\u043e\u0442\u0438", None))
+        self.label_person_rank.setText(QCoreApplication.translate("person_Dialog", u"\u043a\u0430\u043f\u0456\u0442\u0430\u043d", None))
+        self.label_person_last_name.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0440\u043e\u0444\u0438\u043c\u0447\u0443\u043a", None))
+        self.label_person_name.setText(QCoreApplication.translate("person_Dialog", u"\u041e\u043b\u0435\u0433", None))
+        self.label_person_surname.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u043a\u0442\u043e\u0440\u043e\u0432\u0438\u0447", None))
+        self.label.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0437\u0438\u0432\u043d\u0438\u0439", None))
+        self.label_2.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0435\u043b\u0435\u0444\u043e\u043d", None))
+        self.label_person_bloodtype.setText(QCoreApplication.translate("person_Dialog", u"2+", None))
+        self.label_person_birth_date.setText(QCoreApplication.translate("person_Dialog", u"22.10.1999", None))
+        self.label_9.setText(QCoreApplication.translate("person_Dialog", u"\u0413\u0440\u0443\u043f\u0430 \u043a\u0440\u043e\u0432\u0456", None))
+        self.label_person_callsign.setText(QCoreApplication.translate("person_Dialog", u"\u0428\u0442\u0443\u0440\u043c\u0430\u043d", None))
+        self.label_7.setText(QCoreApplication.translate("person_Dialog", u"\u0434\u0430\u0442\u0430 \u043d\u0430\u0440\u043e\u0434\u0436\u0435\u043d\u043d\u044f", None))
+        self.label_person_tel.setText(QCoreApplication.translate("person_Dialog", u"0673451287", None))
+        self.label_3.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0442\u0430\u0442\u044c", None))
+        self.label_person_sex.setText(QCoreApplication.translate("person_Dialog", u"\u0447", None))
+    # retranslateUi
+
