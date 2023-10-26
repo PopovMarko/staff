@@ -19,10 +19,9 @@ class PersonWindow(QDialog):
     def set_mapper(self):
         self.mapper = QDataWidgetMapper()
         self.person_model = PersonModel()
-        self.person_model.setFilter(f'person.id = {self.person_id}')
+        self.person_model.setFilter(f'person_staff.id = {self.person_id}')
         self.person_model.select()
         self.mapper.setModel(self.person_model)
-        # self.mapper.addMapping(self.ui_person.label_staff_name, )
         self.mapper.addMapping(self.ui_person.label_person_rank, 4, b"text")
         self.mapper.addMapping(self.ui_person.label_person_last_name, 3, b"text")
         self.mapper.addMapping(self.ui_person.label_person_name, 1, b"text")
@@ -34,6 +33,7 @@ class PersonWindow(QDialog):
         self.mapper.addMapping(self.ui_person.label_person_sex, 17, b"text")
         self.mapper.addMapping(self.ui_person.label_person_photo, 21, b"text")
         self.mapper.toLast() 
+
 
 
 

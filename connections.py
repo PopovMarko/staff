@@ -154,7 +154,11 @@ class Database ():
                   FOREIGN KEY (person_id) REFERENCES person (id)
                   );""")
 
+        query.exec("""
+                   CREATE VIEW IF NOT EXISTS person_staff AS 
+                   SELECT * FROM person LEFT OUTER JOIN staff ON person.id = staff.person_id
+                   """)
+
         query.exec("""pragma FOREIGN_KEYS = ON;""")
-        query.exec("""pragma case_sensitive_like = OFF;""")
 
 
