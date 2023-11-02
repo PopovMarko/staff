@@ -5,6 +5,7 @@ from PySide6.QtWidgets import QMainWindow, QAbstractItemView
 from ui_files.ui_main_window import Ui_MainWindow
 from models import PersonModel
 from person import PersonWindow
+from orders import OrdersWindow
 
 
 class MainWindow(QMainWindow):
@@ -20,7 +21,12 @@ class MainWindow(QMainWindow):
         self.main_window.tw_person.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
 
     def set_menu_bindings(self):
-        pass
+        self.main_window.action_orders.triggered.connect(self.open_orders_window)
+
+
+    def open_orders_window(self):
+        self.order_window = OrdersWindow()
+        self.order_window.show()
 
     def set_button_bindings(self):
         self.main_window.btn_person_view.clicked.connect(self.open_person_window)

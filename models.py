@@ -1,6 +1,6 @@
 from loguru import logger
 
-from PySide6.QtSql import QSqlRelationalTableModel, QSqlRelation, QSqlTableModel, QSqlQueryModel
+from PySide6.QtSql import  QSqlRelationalTableModel, QSqlRelation, QSqlTableModel, QSqlQueryModel
 
 
 class FamilyModel(QSqlTableModel):
@@ -29,6 +29,40 @@ class PersonModel(QSqlRelationalTableModel):
         self.setRelation(19, QSqlRelation('orders', 'id', 'number'))
         self.setRelation(10, QSqlRelation('passport', 'id', 'number'))
         # self.military_id_model = self.relationModel(6)
+        self.family_related_model = self.relationModel(16)
         self.select()
-        
-        
+
+class MissionsModel(QSqlQueryModel):
+    def __init__(self):
+        super().__init__()
+
+    def setFilter(self, person_id):
+        self.setQuery(f"SELECT\
+                missions.start_date, missions.end_date, missions.content, orders.order_date, orders.number\
+                FROM person_missions join  missions\
+                ON person_missions.mission_id = missions.id\
+                LEFT OUTER JOIN orders\
+                ON missions.mission_order = orders.id\
+                where person_missions.person_id = {person_id}")
+
+class TreatmentModel(QSqlTableModel):
+    def __init__(self):
+        super().__init__()
+        self.setTable('treatments')
+        self.select()
+
+class VacationsModel(QSqlTableModel):
+    def __init__(self):
+        super().__init__()
+        self.setTable('vacations')
+        self.select()
+
+
+class OrdersModel(QSqlTableModel):
+    def __init__(self):
+        super().__init__()
+        self.setTable('orders')
+        self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
+        self.select()
+
+

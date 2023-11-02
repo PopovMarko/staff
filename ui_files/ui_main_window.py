@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'main_windowZCCVwf.ui'
+## Form generated from reading UI file 'main_windowOROGyB.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -28,6 +28,8 @@ class Ui_MainWindow(object):
         MainWindow.resize(739, 439)
         self.action = QAction(MainWindow)
         self.action.setObjectName(u"action")
+        self.action_orders = QAction(MainWindow)
+        self.action_orders.setObjectName(u"action_orders")
         self.centralwidget = QWidget(MainWindow)
         self.centralwidget.setObjectName(u"centralwidget")
         self.horizontalLayout = QHBoxLayout(self.centralwidget)
@@ -74,6 +76,8 @@ class Ui_MainWindow(object):
         self.menu.setObjectName(u"menu")
         self.menu_2 = QMenu(self.menubar)
         self.menu_2.setObjectName(u"menu_2")
+        self.menu_3 = QMenu(self.menubar)
+        self.menu_3.setObjectName(u"menu_3")
         MainWindow.setMenuBar(self.menubar)
         self.statusbar = QStatusBar(MainWindow)
         self.statusbar.setObjectName(u"statusbar")
@@ -81,7 +85,9 @@ class Ui_MainWindow(object):
 
         self.menubar.addAction(self.menu.menuAction())
         self.menubar.addAction(self.menu_2.menuAction())
+        self.menubar.addAction(self.menu_3.menuAction())
         self.menu.addAction(self.action)
+        self.menu_3.addAction(self.action_orders)
 
         self.retranslateUi(MainWindow)
 
@@ -91,9 +97,11 @@ class Ui_MainWindow(object):
     def retranslateUi(self, MainWindow):
         MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"MainWindow", None))
         self.action.setText(QCoreApplication.translate("MainWindow", u"\u0412\u0456\u0434\u043a\u0440\u0438\u0442\u0438", None))
+        self.action_orders.setText(QCoreApplication.translate("MainWindow", u"\u041d\u0430\u043a\u0430\u0437\u0438", None))
         self.label.setText(QCoreApplication.translate("MainWindow", u"\u041f\u043e\u0448\u0443\u043a \u0437\u0430 \u043f\u0440\u0438\u0437\u0432\u0438\u0449\u0435\u043c", None))
         self.btn_person_view.setText(QCoreApplication.translate("MainWindow", u"\u041f\u0435\u0440\u0435\u0433\u043b\u044f\u043d\u0443\u0442\u0438", None))
         self.menu.setTitle(QCoreApplication.translate("MainWindow", u"\u0424\u0430\u0439\u043b", None))
         self.menu_2.setTitle(QCoreApplication.translate("MainWindow", u"\u041f\u0440\u0430\u0432\u043a\u0430", None))
+        self.menu_3.setTitle(QCoreApplication.translate("MainWindow", u"\u0411\u0430\u0437\u0430 \u0434\u0430\u043d\u0438\u0445", None))
     # retranslateUi
 

@@ -7,7 +7,7 @@ from connections import Database
 from views import MainWindow
 
 
-# from family import FamilyWindow
+from family import FamilyWindow
 from person import PersonWindow
 
 class Staff ():

@@ -138,7 +138,7 @@ class Database ():
                    );""")
 
         query.exec("""
-                   CREATE TABLE IF NOT EXISTS staff_missions (
+                   CREATE TABLE IF NOT EXISTS person_missions (
                    mission_id INTEGER,
                    person_id INTEGER,
                    FOREIGN KEY (mission_id) REFERENCES missions (id),
