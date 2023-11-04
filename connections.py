@@ -112,7 +112,10 @@ class Database ():
                    person_id INTEGER,
                    start_date DATE,
                    end_date DATE,
+                   vacation_type TEXT,
+                   order_id INTEGER,
                    FOREIGN KEY (person_id) REFERENCES person (id)
+                   FOREIGN KEY (order_id) REFERENCES orders (id)
                    );""")
 
         query.exec("""
@@ -154,10 +157,10 @@ class Database ():
                   FOREIGN KEY (person_id) REFERENCES person (id)
                   );""")
 
-        query.exec("""
-                   CREATE VIEW IF NOT EXISTS person_staff AS 
-                   SELECT * FROM person LEFT OUTER JOIN staff ON person.id = staff.person_id
-                   """)
+        # query.exec("""
+        #            CREATE VIEW IF NOT EXISTS person_staff AS 
+        #            SELECT * FROM person LEFT OUTER JOIN staff ON person.id = staff.person_id
+        #            """)
 
         query.exec("""pragma FOREIGN_KEYS = ON;""")
 

@@ -1,3 +1,4 @@
+from PySide6.QtSql import QSqlRelationalDelegate
 from loguru import logger
 
 from PySide6.QtCore import QByteArray 
@@ -7,6 +8,7 @@ from PySide6.QtWidgets import QDialog, QDataWidgetMapper
 # from PySide6.QSql import QSqlRelationalModel
 from ui_files.ui_person_window import Ui_person_Dialog
 from models import MissionsModel, PersonModel, TreatmentModel, VacationsModel
+
 
 class PersonWindow(QDialog):
     def __init__(self, person_id):
@@ -18,11 +20,13 @@ class PersonWindow(QDialog):
         self.set_missions_table()
         self.set_treatments_table()
         self.set_vacation_table()
+        self.set_family_table()
 
     def set_mapper(self):
+        """Mapper for main frame of person window"""
         self.mapper = QDataWidgetMapper()
         self.person_model = PersonModel()
-        self.person_model.setFilter(f'person_staff.id = {self.person_id}')
+        self.person_model.setFilter(f'person.id = {self.person_id}')
         self.person_model.select()
         self.mapper.setModel(self.person_model)
         self.mapper.setSubmitPolicy(QDataWidgetMapper.SubmitPolicy.ManualSubmit)
@@ -39,12 +43,29 @@ class PersonWindow(QDialog):
         self.mapper.addMapping(self.ui_person.label_staff_name, 24, b"text")
         self.mapper.toLast() 
 
+        """
+        Family section
+        """
+
+    def set_family_table(self):                
+        """Set mapper"""
         self.family_mapper = QDataWidgetMapper()
         self.family_mapper.setModel(self.person_model.family_related_model)
         self.family_mapper.setSubmitPolicy(QDataWidgetMapper.SubmitPolicy.ManualSubmit)
+        person_fk_family = self.person_model.data(self.person_model.index(0, 16))
+        if not person_fk_family:
+            self.person_model.family_related_model.insertRow(self.person_model.family_related_model.rowCount())
+            family_row_number = self.person_model.family_related_model.rowCount()
+            family_id_index = self.person_model.family_related_model.index(family_row_number - 1, 0)
+            family_wife_index = self.person_model.family_related_model.index(family_row_number - 1, 1)
+            self.person_model.family_related_model.setData(family_wife_index, ' ')
+            self.person_model.family_related_model.submitAll()
+            family_id = self.person_model.family_related_model.data(family_id_index)
+            self.person_model.select()
+            self.person_model.setData(self.person_model.index(0, 16), family_id)
+            self.person_model.submitAll()
         self.person_model.family_related_model.setFilter(
-                f"family.wife = '{self.person_model.data(self.person_model.index(0, 16))}'"
-                )
+                f"family.id = '{self.person_model.data(self.person_model.index(0, 16))}'")
         self.family_mapper.addMapping(self.ui_person.pt_parents, 1)
         self.family_mapper.addMapping(self.ui_person.pt_parent_address,2)
         self.family_mapper.addMapping(self.ui_person.pt_wife, 3, b"plainText")
@@ -53,19 +74,76 @@ class PersonWindow(QDialog):
         self.family_mapper.addMapping(self.ui_person.pt_children,6)
         self.family_mapper.toLast()
 
+        """Buttons bindings"""
+
+        self.ui_person.btn_family_save.clicked.connect(self.save)
+        self.ui_person.btn_family_cancel.clicked.connect(self.family_mapper.revert)
+
+    def save(self):
+        self.family_mapper.submit()
+        self.person_model.family_related_model.submitAll()
+
+        """
+        Missions section
+        """
+
     def set_missions_table(self):
+        """Settings for missions tab on tabview widget"""
         self.missions_model = MissionsModel()
         self.ui_person.tv_missions.setModel(self.missions_model)
         self.missions_model.setFilter(self.person_id)
+
+        
+
+        """
+        Treatment section
+        """
 
     def set_treatments_table(self):
         self.treatments_model = TreatmentModel()
         self.ui_person.tv_treatment.setModel(self.treatments_model)
         self.treatments_model.setFilter(f'treatments.person_id = {self.person_id}')
 
+        """Buttons bindings"""
+        self.ui_person.btn_treatment_add.clicked.connect(self.add_treatment)
+        self.ui_person.btn_treatment_save.clicked.connect(self.treatments_model.submitAll)
+        self.ui_person.btn_treatment_cancel.clicked.connect(self.treatments_model.revertAll)
+        self.ui_person.btn_treatment_delete.clicked.connect(self.delete_treatment)
+
+
+    def add_treatment(self):
+        record = self.treatments_model.record()
+        record.setValue(1, self.person_id)
+        self.treatments_model.insertRecord(self.treatments_model.rowCount(), record)
+
+    def delete_treatment(self):
+        self.treatments_model.removeRow(self.ui_person.tv_treatment.currentIndex().row())
+        self.treatments_model.submitAll()
+
+
+        """
+        Vacations tab section
+        """
+
     def set_vacation_table(self):
         self.vacations_model = VacationsModel()
         self.ui_person.tv_vacation.setModel(self.vacations_model)
         self.vacations_model.setFilter(f'vacations.person_id = {self.person_id}')
+        self.ui_person.tv_vacation.setItemDelegate(QSqlRelationalDelegate(self))
 
+        """Buttons bindings"""
+        self.ui_person.btn_vacation_add.clicked.connect(self.add_vacation)
+        self.ui_person.btn_vacation_save.clicked.connect(self.vacations_model.submitAll)
+        self.ui_person.btn_vacation_cancel.clicked.connect(self.vacations_model.revertAll)
+        self.ui_person.btn_vacation_delete.clicked.connect(self.delete_vacation)
+
+    def add_vacation(self):
+        record = self.vacations_model.record()
+        record.setValue(1, self.person_id)
+        self.vacations_model.insertRecord(self.vacations_model.rowCount(), record)
+
+
+    def delete_vacation(self):
+        self.vacations_model.removeRow(self.ui_person.tv_vacation.currentIndex().row())
+        self.vacations_model.submitAll()
 

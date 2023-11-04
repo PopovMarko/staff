@@ -39,5 +39,5 @@ class MainWindow(QMainWindow):
         self.person_window.show()
 
     def change_person_filter(self, filter_str):
-        self.person_model.setFilter(f"person_staff.last_name LIKE '%{filter_str.upper()}%'")
+        self.person_model.setFilter(f"person.last_name LIKE '%{filter_str.upper()}%'")
 

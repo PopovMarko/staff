@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowXSQrPN.ui'
+## Form generated from reading UI file 'person_windowfsFTvW.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -25,7 +25,7 @@ class Ui_person_Dialog(object):
     def setupUi(self, person_Dialog):
         if not person_Dialog.objectName():
             person_Dialog.setObjectName(u"person_Dialog")
-        person_Dialog.resize(1060, 613)
+        person_Dialog.resize(1060, 640)
         self.gridLayout_2 = QGridLayout(person_Dialog)
         self.gridLayout_2.setObjectName(u"gridLayout_2")
         self.gridLayout = QGridLayout()
@@ -51,7 +51,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.setSizePolicy(sizePolicy1)
         self.page_5 = QWidget()
         self.page_5.setObjectName(u"page_5")
-        self.page_5.setGeometry(QRect(0, 0, 368, 421))
+        self.page_5.setGeometry(QRect(0, 0, 368, 448))
         self.verticalLayout_2 = QVBoxLayout(self.page_5)
         self.verticalLayout_2.setObjectName(u"verticalLayout_2")
         self.gridLayout_4 = QGridLayout()
@@ -104,7 +104,7 @@ class Ui_person_Dialog(object):
 
         self.verticalLayout_2.addLayout(self.gridLayout_4)
 
-        self.verticalSpacer_2 = QSpacerItem(20, 116, QSizePolicy.Minimum, QSizePolicy.Expanding)
+        self.verticalSpacer_2 = QSpacerItem(20, 143, QSizePolicy.Minimum, QSizePolicy.Expanding)
 
         self.verticalLayout_2.addItem(self.verticalSpacer_2)
 
@@ -170,7 +170,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.addItem(self.page_8, u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414")
         self.page_6 = QWidget()
         self.page_6.setObjectName(u"page_6")
-        self.page_6.setGeometry(QRect(0, 0, 256, 421))
+        self.page_6.setGeometry(QRect(0, 0, 256, 448))
         self.toolBox_2.addItem(self.page_6, u"\u0406\u041f\u041d")
 
         self.horizontalLayout_2.addWidget(self.toolBox_2)
@@ -202,7 +202,7 @@ class Ui_person_Dialog(object):
         self.toolBox.setLayoutDirection(Qt.LeftToRight)
         self.page = QWidget()
         self.page.setObjectName(u"page")
-        self.page.setGeometry(QRect(0, 0, 544, 98))
+        self.page.setGeometry(QRect(0, 0, 544, 103))
         self.horizontalLayout_6 = QHBoxLayout(self.page)
         self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
         self.tableView = QTableView(self.page)
@@ -219,7 +219,7 @@ class Ui_person_Dialog(object):
         self.toolBox.addItem(self.page_4, u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f")
         self.page_2 = QWidget()
         self.page_2.setObjectName(u"page_2")
-        self.page_2.setGeometry(QRect(0, 0, 544, 76))
+        self.page_2.setGeometry(QRect(0, 0, 544, 103))
         self.toolBox.addItem(self.page_2, u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f")
 
         self.horizontalLayout_5.addWidget(self.toolBox)
@@ -227,32 +227,119 @@ class Ui_person_Dialog(object):
         self.tabWidget.addTab(self.tab, "")
         self.tab_4 = QWidget()
         self.tab_4.setObjectName(u"tab_4")
-        self.horizontalLayout_3 = QHBoxLayout(self.tab_4)
-        self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
+        self.verticalLayout_7 = QVBoxLayout(self.tab_4)
+        self.verticalLayout_7.setObjectName(u"verticalLayout_7")
         self.tv_missions = QTableView(self.tab_4)
         self.tv_missions.setObjectName(u"tv_missions")
 
-        self.horizontalLayout_3.addWidget(self.tv_missions)
+        self.verticalLayout_7.addWidget(self.tv_missions)
+
+        self.horizontalLayout_11 = QHBoxLayout()
+        self.horizontalLayout_11.setObjectName(u"horizontalLayout_11")
+        self.btn_mission_add = QPushButton(self.tab_4)
+        self.btn_mission_add.setObjectName(u"btn_mission_add")
+
+        self.horizontalLayout_11.addWidget(self.btn_mission_add)
+
+        self.horizontalSpacer_3 = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
+
+        self.horizontalLayout_11.addItem(self.horizontalSpacer_3)
+
+        self.btn_mission_delete = QPushButton(self.tab_4)
+        self.btn_mission_delete.setObjectName(u"btn_mission_delete")
+
+        self.horizontalLayout_11.addWidget(self.btn_mission_delete)
+
+        self.btn_mission_cancel = QPushButton(self.tab_4)
+        self.btn_mission_cancel.setObjectName(u"btn_mission_cancel")
+
+        self.horizontalLayout_11.addWidget(self.btn_mission_cancel)
+
+        self.btn_mission_save = QPushButton(self.tab_4)
+        self.btn_mission_save.setObjectName(u"btn_mission_save")
+
+        self.horizontalLayout_11.addWidget(self.btn_mission_save)
+
+
+        self.verticalLayout_7.addLayout(self.horizontalLayout_11)
 
         self.tabWidget.addTab(self.tab_4, "")
         self.tab_2 = QWidget()
         self.tab_2.setObjectName(u"tab_2")
-        self.horizontalLayout_9 = QHBoxLayout(self.tab_2)
-        self.horizontalLayout_9.setObjectName(u"horizontalLayout_9")
+        self.verticalLayout_5 = QVBoxLayout(self.tab_2)
+        self.verticalLayout_5.setObjectName(u"verticalLayout_5")
         self.tv_vacation = QTableView(self.tab_2)
         self.tv_vacation.setObjectName(u"tv_vacation")
 
-        self.horizontalLayout_9.addWidget(self.tv_vacation)
+        self.verticalLayout_5.addWidget(self.tv_vacation)
+
+        self.horizontalLayout_9 = QHBoxLayout()
+        self.horizontalLayout_9.setObjectName(u"horizontalLayout_9")
+        self.btn_vacation_add = QPushButton(self.tab_2)
+        self.btn_vacation_add.setObjectName(u"btn_vacation_add")
+
+        self.horizontalLayout_9.addWidget(self.btn_vacation_add)
+
+        self.horizontalSpacer = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
+
+        self.horizontalLayout_9.addItem(self.horizontalSpacer)
+
+        self.btn_vacation_delete = QPushButton(self.tab_2)
+        self.btn_vacation_delete.setObjectName(u"btn_vacation_delete")
+
+        self.horizontalLayout_9.addWidget(self.btn_vacation_delete)
+
+        self.btn_vacation_cancel = QPushButton(self.tab_2)
+        self.btn_vacation_cancel.setObjectName(u"btn_vacation_cancel")
+
+        self.horizontalLayout_9.addWidget(self.btn_vacation_cancel)
+
+        self.btn_vacation_save = QPushButton(self.tab_2)
+        self.btn_vacation_save.setObjectName(u"btn_vacation_save")
+
+        self.horizontalLayout_9.addWidget(self.btn_vacation_save)
+
+
+        self.verticalLayout_5.addLayout(self.horizontalLayout_9)
 
         self.tabWidget.addTab(self.tab_2, "")
         self.tab_3 = QWidget()
         self.tab_3.setObjectName(u"tab_3")
-        self.horizontalLayout_8 = QHBoxLayout(self.tab_3)
-        self.horizontalLayout_8.setObjectName(u"horizontalLayout_8")
+        self.verticalLayout_6 = QVBoxLayout(self.tab_3)
+        self.verticalLayout_6.setObjectName(u"verticalLayout_6")
         self.tv_treatment = QTableView(self.tab_3)
         self.tv_treatment.setObjectName(u"tv_treatment")
 
-        self.horizontalLayout_8.addWidget(self.tv_treatment)
+        self.verticalLayout_6.addWidget(self.tv_treatment)
+
+        self.horizontalLayout_10 = QHBoxLayout()
+        self.horizontalLayout_10.setObjectName(u"horizontalLayout_10")
+        self.btn_treatment_add = QPushButton(self.tab_3)
+        self.btn_treatment_add.setObjectName(u"btn_treatment_add")
+
+        self.horizontalLayout_10.addWidget(self.btn_treatment_add)
+
+        self.horizontalSpacer_2 = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
+
+        self.horizontalLayout_10.addItem(self.horizontalSpacer_2)
+
+        self.btn_treatment_delete = QPushButton(self.tab_3)
+        self.btn_treatment_delete.setObjectName(u"btn_treatment_delete")
+
+        self.horizontalLayout_10.addWidget(self.btn_treatment_delete)
+
+        self.btn_treatment_cancel = QPushButton(self.tab_3)
+        self.btn_treatment_cancel.setObjectName(u"btn_treatment_cancel")
+
+        self.horizontalLayout_10.addWidget(self.btn_treatment_cancel)
+
+        self.btn_treatment_save = QPushButton(self.tab_3)
+        self.btn_treatment_save.setObjectName(u"btn_treatment_save")
+
+        self.horizontalLayout_10.addWidget(self.btn_treatment_save)
+
+
+        self.verticalLayout_6.addLayout(self.horizontalLayout_10)
 
         self.tabWidget.addTab(self.tab_3, "")
         self.tab_7 = QWidget()
@@ -262,6 +349,8 @@ class Ui_person_Dialog(object):
         self.tab_5.setObjectName(u"tab_5")
         self.horizontalLayout_4 = QHBoxLayout(self.tab_5)
         self.horizontalLayout_4.setObjectName(u"horizontalLayout_4")
+        self.verticalLayout_8 = QVBoxLayout()
+        self.verticalLayout_8.setObjectName(u"verticalLayout_8")
         self.formLayout = QFormLayout()
         self.formLayout.setObjectName(u"formLayout")
         self.formLayout.setFieldGrowthPolicy(QFormLayout.ExpandingFieldsGrow)
@@ -269,6 +358,16 @@ class Ui_person_Dialog(object):
         self.label_4.setObjectName(u"label_4")
 
         self.formLayout.setWidget(0, QFormLayout.LabelRole, self.label_4)
+
+        self.pt_wife = QPlainTextEdit(self.tab_5)
+        self.pt_wife.setObjectName(u"pt_wife")
+        sizePolicy4 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.Minimum)
+        sizePolicy4.setHorizontalStretch(0)
+        sizePolicy4.setVerticalStretch(0)
+        sizePolicy4.setHeightForWidth(self.pt_wife.sizePolicy().hasHeightForWidth())
+        self.pt_wife.setSizePolicy(sizePolicy4)
+
+        self.formLayout.setWidget(0, QFormLayout.FieldRole, self.pt_wife)
 
         self.label_25 = QLabel(self.tab_5)
         self.label_25.setObjectName(u"label_25")
@@ -294,48 +393,60 @@ class Ui_person_Dialog(object):
         self.label_22 = QLabel(self.tab_5)
         self.label_22.setObjectName(u"label_22")
 
-        self.formLayout.setWidget(4, QFormLayout.LabelRole, self.label_22)
+        self.formLayout.setWidget(3, QFormLayout.LabelRole, self.label_22)
 
         self.pt_parents = QPlainTextEdit(self.tab_5)
         self.pt_parents.setObjectName(u"pt_parents")
         self.pt_parents.setMaximumSize(QSize(16777215, 40))
 
-        self.formLayout.setWidget(4, QFormLayout.FieldRole, self.pt_parents)
+        self.formLayout.setWidget(3, QFormLayout.FieldRole, self.pt_parents)
 
         self.label_23 = QLabel(self.tab_5)
         self.label_23.setObjectName(u"label_23")
 
-        self.formLayout.setWidget(5, QFormLayout.LabelRole, self.label_23)
+        self.formLayout.setWidget(4, QFormLayout.LabelRole, self.label_23)
 
         self.pt_parent_address = QPlainTextEdit(self.tab_5)
         self.pt_parent_address.setObjectName(u"pt_parent_address")
         self.pt_parent_address.setMaximumSize(QSize(16777215, 40))
 
-        self.formLayout.setWidget(5, QFormLayout.FieldRole, self.pt_parent_address)
+        self.formLayout.setWidget(4, QFormLayout.FieldRole, self.pt_parent_address)
 
         self.label_24 = QLabel(self.tab_5)
         self.label_24.setObjectName(u"label_24")
 
-        self.formLayout.setWidget(6, QFormLayout.LabelRole, self.label_24)
+        self.formLayout.setWidget(5, QFormLayout.LabelRole, self.label_24)
 
         self.pt_children = QPlainTextEdit(self.tab_5)
         self.pt_children.setObjectName(u"pt_children")
         self.pt_children.setMaximumSize(QSize(16777215, 40))
 
-        self.formLayout.setWidget(6, QFormLayout.FieldRole, self.pt_children)
-
-        self.pt_wife = QPlainTextEdit(self.tab_5)
-        self.pt_wife.setObjectName(u"pt_wife")
-
-        self.formLayout.setWidget(0, QFormLayout.FieldRole, self.pt_wife)
-
-        self.btn_save = QPushButton(self.tab_5)
-        self.btn_save.setObjectName(u"btn_save")
-
-        self.formLayout.setWidget(7, QFormLayout.FieldRole, self.btn_save)
+        self.formLayout.setWidget(5, QFormLayout.FieldRole, self.pt_children)
 
 
-        self.horizontalLayout_4.addLayout(self.formLayout)
+        self.verticalLayout_8.addLayout(self.formLayout)
+
+        self.horizontalLayout_3 = QHBoxLayout()
+        self.horizontalLayout_3.setObjectName(u"horizontalLayout_3")
+        self.horizontalSpacer_4 = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
+
+        self.horizontalLayout_3.addItem(self.horizontalSpacer_4)
+
+        self.btn_family_cancel = QPushButton(self.tab_5)
+        self.btn_family_cancel.setObjectName(u"btn_family_cancel")
+
+        self.horizontalLayout_3.addWidget(self.btn_family_cancel)
+
+        self.btn_family_save = QPushButton(self.tab_5)
+        self.btn_family_save.setObjectName(u"btn_family_save")
+
+        self.horizontalLayout_3.addWidget(self.btn_family_save)
+
+
+        self.verticalLayout_8.addLayout(self.horizontalLayout_3)
+
+
+        self.horizontalLayout_4.addLayout(self.verticalLayout_8)
 
         self.tabWidget.addTab(self.tab_5, "")
         self.tab_6 = QWidget()
@@ -349,11 +460,11 @@ class Ui_person_Dialog(object):
 
         self.frame = QFrame(person_Dialog)
         self.frame.setObjectName(u"frame")
-        sizePolicy4 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.MinimumExpanding)
-        sizePolicy4.setHorizontalStretch(0)
-        sizePolicy4.setVerticalStretch(15)
-        sizePolicy4.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
-        self.frame.setSizePolicy(sizePolicy4)
+        sizePolicy5 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.MinimumExpanding)
+        sizePolicy5.setHorizontalStretch(0)
+        sizePolicy5.setVerticalStretch(15)
+        sizePolicy5.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
+        self.frame.setSizePolicy(sizePolicy5)
         self.frame.setMinimumSize(QSize(0, 0))
         self.frame.setFrameShape(QFrame.Panel)
         self.frame.setFrameShadow(QFrame.Raised)
@@ -393,11 +504,11 @@ class Ui_person_Dialog(object):
         self.horizontalLayout.setObjectName(u"horizontalLayout")
         self.label_person_last_name = QLabel(self.frame_2)
         self.label_person_last_name.setObjectName(u"label_person_last_name")
-        sizePolicy5 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Preferred)
-        sizePolicy5.setHorizontalStretch(0)
-        sizePolicy5.setVerticalStretch(0)
-        sizePolicy5.setHeightForWidth(self.label_person_last_name.sizePolicy().hasHeightForWidth())
-        self.label_person_last_name.setSizePolicy(sizePolicy5)
+        sizePolicy6 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Preferred)
+        sizePolicy6.setHorizontalStretch(0)
+        sizePolicy6.setVerticalStretch(0)
+        sizePolicy6.setHeightForWidth(self.label_person_last_name.sizePolicy().hasHeightForWidth())
+        self.label_person_last_name.setSizePolicy(sizePolicy6)
         font = QFont()
         font.setFamilies([u"Times New Roman"])
         font.setPointSize(18)
@@ -409,8 +520,8 @@ class Ui_person_Dialog(object):
 
         self.label_person_name = QLabel(self.frame_2)
         self.label_person_name.setObjectName(u"label_person_name")
-        sizePolicy5.setHeightForWidth(self.label_person_name.sizePolicy().hasHeightForWidth())
-        self.label_person_name.setSizePolicy(sizePolicy5)
+        sizePolicy6.setHeightForWidth(self.label_person_name.sizePolicy().hasHeightForWidth())
+        self.label_person_name.setSizePolicy(sizePolicy6)
         font1 = QFont()
         font1.setFamilies([u"Times New Roman"])
         font1.setPointSize(18)
@@ -421,8 +532,8 @@ class Ui_person_Dialog(object):
 
         self.label_person_surname = QLabel(self.frame_2)
         self.label_person_surname.setObjectName(u"label_person_surname")
-        sizePolicy5.setHeightForWidth(self.label_person_surname.sizePolicy().hasHeightForWidth())
-        self.label_person_surname.setSizePolicy(sizePolicy5)
+        sizePolicy6.setHeightForWidth(self.label_person_surname.sizePolicy().hasHeightForWidth())
+        self.label_person_surname.setSizePolicy(sizePolicy6)
         self.label_person_surname.setFont(font1)
 
         self.horizontalLayout.addWidget(self.label_person_surname)
@@ -499,9 +610,9 @@ class Ui_person_Dialog(object):
 
         self.retranslateUi(person_Dialog)
 
-        self.toolBox_2.setCurrentIndex(1)
-        self.tabWidget.setCurrentIndex(2)
-        self.toolBox.setCurrentIndex(3)
+        self.toolBox_2.setCurrentIndex(0)
+        self.tabWidget.setCurrentIndex(5)
+        self.toolBox.setCurrentIndex(2)
 
 
         QMetaObject.connectSlotsByName(person_Dialog)
@@ -532,8 +643,20 @@ class Ui_person_Dialog(object):
         self.toolBox.setItemText(self.toolBox.indexOf(self.page_4), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f", None))
         self.toolBox.setItemText(self.toolBox.indexOf(self.page_2), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab), QCoreApplication.translate("person_Dialog", u"\u041d\u0430\u043a\u0430\u0437\u0438", None))
+        self.btn_mission_add.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u043e\u0434\u0430\u0442\u0438", None))
+        self.btn_mission_delete.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438", None))
+        self.btn_mission_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
+        self.btn_mission_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_4), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0434\u0440\u044f\u0434\u0436\u0435\u043d\u043d\u044f", None))
+        self.btn_vacation_add.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u043e\u0434\u0430\u0442\u0438", None))
+        self.btn_vacation_delete.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438", None))
+        self.btn_vacation_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
+        self.btn_vacation_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_2), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0434\u043f\u0443\u0441\u0442\u043a\u0438", None))
+        self.btn_treatment_add.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u043e\u0434\u0430\u0442\u0438", None))
+        self.btn_treatment_delete.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438", None))
+        self.btn_treatment_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
+        self.btn_treatment_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_3), QCoreApplication.translate("person_Dialog", u"\u041b\u0456\u043a\u0443\u0432\u0430\u043d\u043d\u044f", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_7), QCoreApplication.translate("person_Dialog", u"\u041e\u0441\u0432\u0456\u0442\u0430", None))
         self.label_4.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0440\u0443\u0436\u0438\u043d\u0430 / \u0427\u043e\u043b\u043e\u0432\u0456\u043a", None))
@@ -542,7 +665,8 @@ class Ui_person_Dialog(object):
         self.label_22.setText(QCoreApplication.translate("person_Dialog", u"\u0411\u0430\u0442\u044c\u043a\u0438", None))
         self.label_23.setText(QCoreApplication.translate("person_Dialog", u"\u0410\u0434\u0440\u0435\u0441\u0430", None))
         self.label_24.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0456\u0442\u0438", None))
-        self.btn_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
+        self.btn_family_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
+        self.btn_family_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_5), QCoreApplication.translate("person_Dialog", u"\u0420\u043e\u0434\u0438\u043d\u0430", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_6), QCoreApplication.translate("person_Dialog", u"\u041d\u0430\u0433\u043e\u0440\u043e\u0434\u0438", None))
         self.label_person_photo.setText(QCoreApplication.translate("person_Dialog", u"\u0424\u041e\u0422\u041e", None))

@@ -7,6 +7,8 @@ class FamilyModel(QSqlTableModel):
     def __init__(self):
         super().__init__()
         self.setTable('family')
+        self.setEditStrategy(self.EditStrategy.OnManualSubmit)
+        self.select()
 
 class StaffModel(QSqlRelationalTableModel):
     def __init__(self):
@@ -19,12 +21,12 @@ class PersonModel(QSqlRelationalTableModel):
     def __init__(self):
         super().__init__()
         self.setJoinMode(self.JoinMode.LeftJoin)
-        self.setTable('person_staff')
+        self.setTable('person')
         self.setRelation(6, QSqlRelation('military_id', 'id', 'number'))
         self.setRelation(7, QSqlRelation('combatant_id', 'id', 'number'))
         self.setRelation(8, QSqlRelation('orders', 'id', 'number'))
         self.setRelation(9, QSqlRelation('orders', 'id', 'number'))
-        self.setRelation(16, QSqlRelation('family', 'id', 'wife'))
+        self.setRelation(16, QSqlRelation('family', 'id', 'id'))
         self.setRelation(17, QSqlRelation('orders', 'id', 'number'))
         self.setRelation(19, QSqlRelation('orders', 'id', 'number'))
         self.setRelation(10, QSqlRelation('passport', 'id', 'number'))
@@ -49,14 +51,16 @@ class TreatmentModel(QSqlTableModel):
     def __init__(self):
         super().__init__()
         self.setTable('treatments')
+        self.setEditStrategy(self.EditStrategy.OnManualSubmit)
         self.select()
 
-class VacationsModel(QSqlTableModel):
+class VacationsModel(QSqlRelationalTableModel):
     def __init__(self):
         super().__init__()
         self.setTable('vacations')
+        self.setRelation(5, QSqlRelation('orders', 'id', 'number'))
+        self.setEditStrategy(self.EditStrategy.OnManualSubmit)
         self.select()
-
 
 class OrdersModel(QSqlTableModel):
     def __init__(self):
