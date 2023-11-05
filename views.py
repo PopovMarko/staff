@@ -6,6 +6,7 @@ from ui_files.ui_main_window import Ui_MainWindow
 from models import PersonModel
 from person import PersonWindow
 from orders import OrdersWindow
+from staff import StaffWindow
 
 
 class MainWindow(QMainWindow):
@@ -22,6 +23,7 @@ class MainWindow(QMainWindow):
 
     def set_menu_bindings(self):
         self.main_window.action_orders.triggered.connect(self.open_orders_window)
+        self.main_window.action_staff.triggered.connect(self.open_staff_window)
 
 
     def open_orders_window(self):
@@ -41,3 +43,6 @@ class MainWindow(QMainWindow):
     def change_person_filter(self, filter_str):
         self.person_model.setFilter(f"person.last_name LIKE '%{filter_str.upper()}%'")
 
+    def open_staff_window(self):
+        self.staff_window = StaffWindow()
+        self.staff_window.show()

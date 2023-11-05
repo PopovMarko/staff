@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowfsFTvW.ui'
+## Form generated from reading UI file 'person_windowrSuMFn.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -361,7 +361,7 @@ class Ui_person_Dialog(object):
 
         self.pt_wife = QPlainTextEdit(self.tab_5)
         self.pt_wife.setObjectName(u"pt_wife")
-        sizePolicy4 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.Minimum)
+        sizePolicy4 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.Preferred)
         sizePolicy4.setHorizontalStretch(0)
         sizePolicy4.setVerticalStretch(0)
         sizePolicy4.setHeightForWidth(self.pt_wife.sizePolicy().hasHeightForWidth())
@@ -376,6 +376,11 @@ class Ui_person_Dialog(object):
 
         self.le_wife_tel = QLineEdit(self.tab_5)
         self.le_wife_tel.setObjectName(u"le_wife_tel")
+        sizePolicy5 = QSizePolicy(QSizePolicy.Expanding, QSizePolicy.Preferred)
+        sizePolicy5.setHorizontalStretch(0)
+        sizePolicy5.setVerticalStretch(0)
+        sizePolicy5.setHeightForWidth(self.le_wife_tel.sizePolicy().hasHeightForWidth())
+        self.le_wife_tel.setSizePolicy(sizePolicy5)
 
         self.formLayout.setWidget(1, QFormLayout.FieldRole, self.le_wife_tel)
 
@@ -386,6 +391,8 @@ class Ui_person_Dialog(object):
 
         self.pt_wife_address = QPlainTextEdit(self.tab_5)
         self.pt_wife_address.setObjectName(u"pt_wife_address")
+        sizePolicy5.setHeightForWidth(self.pt_wife_address.sizePolicy().hasHeightForWidth())
+        self.pt_wife_address.setSizePolicy(sizePolicy5)
         self.pt_wife_address.setMaximumSize(QSize(16777215, 40))
 
         self.formLayout.setWidget(2, QFormLayout.FieldRole, self.pt_wife_address)
@@ -397,6 +404,8 @@ class Ui_person_Dialog(object):
 
         self.pt_parents = QPlainTextEdit(self.tab_5)
         self.pt_parents.setObjectName(u"pt_parents")
+        sizePolicy5.setHeightForWidth(self.pt_parents.sizePolicy().hasHeightForWidth())
+        self.pt_parents.setSizePolicy(sizePolicy5)
         self.pt_parents.setMaximumSize(QSize(16777215, 40))
 
         self.formLayout.setWidget(3, QFormLayout.FieldRole, self.pt_parents)
@@ -408,6 +417,8 @@ class Ui_person_Dialog(object):
 
         self.pt_parent_address = QPlainTextEdit(self.tab_5)
         self.pt_parent_address.setObjectName(u"pt_parent_address")
+        sizePolicy5.setHeightForWidth(self.pt_parent_address.sizePolicy().hasHeightForWidth())
+        self.pt_parent_address.setSizePolicy(sizePolicy5)
         self.pt_parent_address.setMaximumSize(QSize(16777215, 40))
 
         self.formLayout.setWidget(4, QFormLayout.FieldRole, self.pt_parent_address)
@@ -419,6 +430,8 @@ class Ui_person_Dialog(object):
 
         self.pt_children = QPlainTextEdit(self.tab_5)
         self.pt_children.setObjectName(u"pt_children")
+        sizePolicy5.setHeightForWidth(self.pt_children.sizePolicy().hasHeightForWidth())
+        self.pt_children.setSizePolicy(sizePolicy5)
         self.pt_children.setMaximumSize(QSize(16777215, 40))
 
         self.formLayout.setWidget(5, QFormLayout.FieldRole, self.pt_children)
@@ -460,11 +473,11 @@ class Ui_person_Dialog(object):
 
         self.frame = QFrame(person_Dialog)
         self.frame.setObjectName(u"frame")
-        sizePolicy5 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.MinimumExpanding)
-        sizePolicy5.setHorizontalStretch(0)
-        sizePolicy5.setVerticalStretch(15)
-        sizePolicy5.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
-        self.frame.setSizePolicy(sizePolicy5)
+        sizePolicy6 = QSizePolicy(QSizePolicy.MinimumExpanding, QSizePolicy.MinimumExpanding)
+        sizePolicy6.setHorizontalStretch(0)
+        sizePolicy6.setVerticalStretch(15)
+        sizePolicy6.setHeightForWidth(self.frame.sizePolicy().hasHeightForWidth())
+        self.frame.setSizePolicy(sizePolicy6)
         self.frame.setMinimumSize(QSize(0, 0))
         self.frame.setFrameShape(QFrame.Panel)
         self.frame.setFrameShadow(QFrame.Raised)
@@ -504,11 +517,11 @@ class Ui_person_Dialog(object):
         self.horizontalLayout.setObjectName(u"horizontalLayout")
         self.label_person_last_name = QLabel(self.frame_2)
         self.label_person_last_name.setObjectName(u"label_person_last_name")
-        sizePolicy6 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Preferred)
-        sizePolicy6.setHorizontalStretch(0)
-        sizePolicy6.setVerticalStretch(0)
-        sizePolicy6.setHeightForWidth(self.label_person_last_name.sizePolicy().hasHeightForWidth())
-        self.label_person_last_name.setSizePolicy(sizePolicy6)
+        sizePolicy7 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Preferred)
+        sizePolicy7.setHorizontalStretch(0)
+        sizePolicy7.setVerticalStretch(0)
+        sizePolicy7.setHeightForWidth(self.label_person_last_name.sizePolicy().hasHeightForWidth())
+        self.label_person_last_name.setSizePolicy(sizePolicy7)
         font = QFont()
         font.setFamilies([u"Times New Roman"])
         font.setPointSize(18)
@@ -520,8 +533,8 @@ class Ui_person_Dialog(object):
 
         self.label_person_name = QLabel(self.frame_2)
         self.label_person_name.setObjectName(u"label_person_name")
-        sizePolicy6.setHeightForWidth(self.label_person_name.sizePolicy().hasHeightForWidth())
-        self.label_person_name.setSizePolicy(sizePolicy6)
+        sizePolicy7.setHeightForWidth(self.label_person_name.sizePolicy().hasHeightForWidth())
+        self.label_person_name.setSizePolicy(sizePolicy7)
         font1 = QFont()
         font1.setFamilies([u"Times New Roman"])
         font1.setPointSize(18)
@@ -532,8 +545,8 @@ class Ui_person_Dialog(object):
 
         self.label_person_surname = QLabel(self.frame_2)
         self.label_person_surname.setObjectName(u"label_person_surname")
-        sizePolicy6.setHeightForWidth(self.label_person_surname.sizePolicy().hasHeightForWidth())
-        self.label_person_surname.setSizePolicy(sizePolicy6)
+        sizePolicy7.setHeightForWidth(self.label_person_surname.sizePolicy().hasHeightForWidth())
+        self.label_person_surname.setSizePolicy(sizePolicy7)
         self.label_person_surname.setFont(font1)
 
         self.horizontalLayout.addWidget(self.label_person_surname)

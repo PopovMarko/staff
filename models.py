@@ -69,4 +69,11 @@ class OrdersModel(QSqlTableModel):
         self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
         self.select()
 
-
+class StaffModel(QSqlRelationalTableModel):
+    def __init__(self):
+        super().__init__()
+        self.setTable('staff')
+        self.setJoinMode(self.JoinMode.LeftJoin)
+        self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
+        self.setRelation(7, QSqlRelation('person', 'id', 'last_name'))
+        self.select()
