@@ -47,6 +47,7 @@ class MissionsModel(QSqlQueryModel):
                 ON missions.mission_order = orders.id\
                 where person_missions.person_id = {person_id}")
 
+
 class TreatmentModel(QSqlTableModel):
     def __init__(self):
         super().__init__()
@@ -69,11 +70,43 @@ class OrdersModel(QSqlTableModel):
         self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
         self.select()
 
-class StaffModel(QSqlRelationalTableModel):
+class StaffModel(QSqlQueryModel):
     def __init__(self):
         super().__init__()
-        self.setTable('staff')
-        self.setJoinMode(self.JoinMode.LeftJoin)
-        self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
-        self.setRelation(7, QSqlRelation('person', 'id', 'last_name'))
-        self.select()
+        self.setFilter()
+
+    def setFilter(self, filter_string = 'staff.name LIKE "%%"'):
+        self.setQuery(f"""SELECT 
+                      staff."id",
+                      staff."name",
+                      staff."full_name",
+                      staff."tariff",
+                      staff."vos_code",
+                      staff."staff_rank",
+                      staff."category",
+                      staff."person_id",
+                      person.last_name 
+                      FROM 
+                      staff LEFT JOIN person  
+                      ON staff."person_id"=person.id
+                      WHERE {filter_string};""")
+
+    def setData(self, index, data):
+        self.setQuery(update staff set() vlues() where staff.id = )
+
+
+
+
+
+
+
+
+
+# class StaffModel(QSqlRelationalTableModel):
+#     def __init__(self):
+#         super().__init__()
+#         self.setTable('staff')
+#         self.setJoinMode(self.JoinMode.LeftJoin)
+#         self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
+#         self.setRelation(7, QSqlRelation('person', 'id', 'last_name'))
+#         self.select()

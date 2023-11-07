@@ -1,6 +1,8 @@
+from loguru import logger
 
+from PySide6.QtCore import QModelIndex
 from PySide6.QtSql import QSqlTableModel
-from PySide6.QtWidgets import QDialog
+from PySide6.QtWidgets import QAbstractItemView, QDialog
 
 from ui_files.ui_staff_window import Ui_staff_Dialog
 
@@ -17,15 +19,38 @@ class StaffWindow(QDialog):
     def set_staff_table(self):
         self.staff_model = StaffModel()
         self.ui_staff.tv_staff.setModel(self.staff_model)
+        self.ui_staff.tv_staff.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
+        self.ui_staff.tv_staff.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
 
     def set_button_bindings(self):
-        # self.ui_staff.btn_add.clicked.connect(self.add_order)
-        # self.ui_staff.btn_save.clicked.connect(self.save_all)
-        # self.ui_staff.btn_cancel.clicked.connect(self.close)
         self.ui_staff.le_staff_search.textChanged.connect(self.change_staff_filter)
+        self.ui_staff.btn_vacancy.toggled.connect(self.change_staff_filter)
+        self.ui_staff.btn_free_position.clicked.connect(self.set_free_position)
+        self.ui_staff.btn_appoint_position.clicked.connect(self.appoint_position)
 
-    def change_staff_filter(self, filter_text):
-        self.staff_model.setFilter(f"staff.name LIKE '%{filter_text}%'")
+    def change_staff_filter(self):
+        filter_text = self.ui_staff.le_staff_search.text()
+        if self.ui_staff.btn_vacancy.isChecked():
+            self.staff_model.setFilter(f"staff.name LIKE '%{filter_text}%' and staff.person_id is null")
+        else:
+            self.staff_model.setFilter(f"staff.name LIKE '%{filter_text}%'")
+
+    def set_free_position(self):
+        if self.ui_staff.tv_staff.selectionModel().hasSelection():
+            staff_id = self.ui_staff.tv_staff.selectionModel().selectedRows()[0].data()
+            staff_index = self.staff_model.match(self.staff_model.index(0,0), 0, staff_id, -1 )[0]
+
+            record = self.staff_model.record(staff_index.row())
+            logger.debug(record)
+            record.setNull(7)
+            logger.debug(record)
+            self.staff_model.setRecord(staff_index.row(), record)
+            self.staff_model.submitAll()
+            logger.debug(self.staff_model.index(staff_index.row(), 7).data())
+            logger.debug(self.staff_model.lastError())
+
+    def appoint_position(self):
+        pass
 
     def add_order(self):
         pass
