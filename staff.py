@@ -46,8 +46,11 @@ class StaffWindow(QDialog):
 
 
     def appoint_position(self):
-        self.person_to_staff = PersonToStaffWindow()
-        self.person_to_staff.show()
+        if self.ui_staff.tv_staff.selectionModel().hasSelection():
+            staff_id = self.ui_staff.tv_staff.selectionModel().selectedRows()[0].data()
+            self.person_to_staff = PersonToStaffWindow(self, staff_id)
+            self.person_to_staff.show()
+            
 
     def add_order(self):
         pass
