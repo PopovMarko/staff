@@ -8,6 +8,8 @@ from ui_files.ui_staff_window import Ui_staff_Dialog
 
 from models import StaffModel
 
+from person_to_staff import PersonToStaffWindow
+
 class StaffWindow(QDialog):
     def __init__(self):
         super().__init__()
@@ -42,8 +44,10 @@ class StaffWindow(QDialog):
             staff_index_tochange = self.staff_model.index(staff_index.row(), 7)
             self.staff_model.setData(staff_index_tochange, 'null')
 
+
     def appoint_position(self):
-        pass
+        self.person_to_staff = PersonToStaffWindow()
+        self.person_to_staff.show()
 
     def add_order(self):
         pass
