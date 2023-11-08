@@ -76,6 +76,7 @@ class StaffModel(QSqlQueryModel):
         self.setFilter()
 
     def setFilter(self, filter_string = 'staff.name LIKE "%%"'):
+        self.filter_string = filter_string
         self.setQuery(f"""SELECT 
                       staff."id",
                       staff."name",
@@ -89,24 +90,11 @@ class StaffModel(QSqlQueryModel):
                       FROM 
                       staff LEFT JOIN person  
                       ON staff."person_id"=person.id
-                      WHERE {filter_string};""")
+                      WHERE {self.filter_string};""")
 
     def setData(self, index, data):
-        self.setQuery(update staff set() vlues() where staff.id = )
-
-
-
-
-
-
-
-
-
-# class StaffModel(QSqlRelationalTableModel):
-#     def __init__(self):
-#         super().__init__()
-#         self.setTable('staff')
-#         self.setJoinMode(self.JoinMode.LeftJoin)
-#         self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
-#         self.setRelation(7, QSqlRelation('person', 'id', 'last_name'))
-#         self.select()
+        staff_id = self.data(self.index(index.row(), 0), 0)
+        field_name = self.record().fieldName(index.column())
+        self.setQuery(f"UPDATE staff SET {field_name} = {data} where id = '{staff_id}';")
+        self.setFilter(self.filter_string)
+        

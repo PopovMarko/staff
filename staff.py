@@ -39,15 +39,8 @@ class StaffWindow(QDialog):
         if self.ui_staff.tv_staff.selectionModel().hasSelection():
             staff_id = self.ui_staff.tv_staff.selectionModel().selectedRows()[0].data()
             staff_index = self.staff_model.match(self.staff_model.index(0,0), 0, staff_id, -1 )[0]
-
-            record = self.staff_model.record(staff_index.row())
-            logger.debug(record)
-            record.setNull(7)
-            logger.debug(record)
-            self.staff_model.setRecord(staff_index.row(), record)
-            self.staff_model.submitAll()
-            logger.debug(self.staff_model.index(staff_index.row(), 7).data())
-            logger.debug(self.staff_model.lastError())
+            staff_index_tochange = self.staff_model.index(staff_index.row(), 7)
+            self.staff_model.setData(staff_index_tochange, 'null')
 
     def appoint_position(self):
         pass
