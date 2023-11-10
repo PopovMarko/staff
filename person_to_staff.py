@@ -22,6 +22,9 @@ class PersonToStaffWindow(QDialog):
         self.ui_person_to_staff.tv_person_appoint.setModel(self.appoint_person_model)
         self.ui_person_to_staff.tv_person_appoint.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.ui_person_to_staff.tv_person_appoint.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
+        self.ui_person_to_staff.tv_person_appoint.setColumnHidden(1, True)
+        self.ui_person_to_staff.tv_person_appoint.setColumnHidden(6, True)
+        self.ui_person_to_staff.tv_person_appoint.setColumnHidden(7, True)
 
 
     def set_buttons_bindings(self):

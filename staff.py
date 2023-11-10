@@ -23,6 +23,9 @@ class StaffWindow(QDialog):
         self.ui_staff.tv_staff.setModel(self.staff_model)
         self.ui_staff.tv_staff.setSelectionBehavior(QAbstractItemView.SelectionBehavior.SelectRows)
         self.ui_staff.tv_staff.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
+        self.ui_staff.tv_staff.setColumnHidden(1, True)
+        self.ui_staff.tv_staff.setColumnHidden(6, True)
+        self.ui_staff.tv_staff.setColumnHidden(7, True)
 
     def set_button_bindings(self):
         self.ui_staff.le_staff_search.textChanged.connect(self.change_staff_filter)

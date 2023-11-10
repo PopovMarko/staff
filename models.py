@@ -10,13 +10,6 @@ class FamilyModel(QSqlTableModel):
         self.setEditStrategy(self.EditStrategy.OnManualSubmit)
         self.select()
 
-class StaffModel(QSqlRelationalTableModel):
-    def __init__(self):
-        super().__init__()
-        self.setTable('staff')
-        self.setRelation(7, QSqlRelation('person', 'id', 'last_name'))
-        self.person_model = self.relationModel(7)
-
 class PersonModel(QSqlRelationalTableModel):
     def __init__(self):
         super().__init__()
@@ -24,14 +17,14 @@ class PersonModel(QSqlRelationalTableModel):
         self.setTable('person')
         self.setRelation(6, QSqlRelation('military_id', 'id', 'number'))
         self.setRelation(7, QSqlRelation('combatant_id', 'id', 'number'))
-        self.setRelation(8, QSqlRelation('orders', 'id', 'number'))
-        self.setRelation(9, QSqlRelation('orders', 'id', 'number'))
-        self.setRelation(16, QSqlRelation('family', 'id', 'id'))
-        self.setRelation(17, QSqlRelation('orders', 'id', 'number'))
-        self.setRelation(19, QSqlRelation('orders', 'id', 'number'))
-        self.setRelation(10, QSqlRelation('passport', 'id', 'number'))
+        # self.setRelation(8, QSqlRelation('orders', 'id', 'number'))
+        # self.setRelation(9, QSqlRelation('orders', 'id', 'number'))
+        self.setRelation(8, QSqlRelation('passport', 'id', 'number'))
+        self.setRelation(14, QSqlRelation('family', 'id', 'id'))
+        # self.setRelation(17, QSqlRelation('orders', 'id', 'number'))
+        # self.setRelation(19, QSqlRelation('orders', 'id', 'number'))
         # self.military_id_model = self.relationModel(6)
-        self.family_related_model = self.relationModel(16)
+        self.family_related_model = self.relationModel(14)
         self.select()
 
 class MissionsModel(QSqlQueryModel):
@@ -70,6 +63,24 @@ class OrdersModel(QSqlTableModel):
         self.setEditStrategy(QSqlTableModel.EditStrategy.OnManualSubmit)
         self.select()
 
+# class OrdersPersonModel(QSqlRelationalTableModel):
+#     def __init__(self):
+#         super().__init__()
+#         self.setTable('person_orders')
+#         self.setRelation(1, QSqlRelation('orders', 'id', 'content'))
+#         self.setRelation(0, QSqlRelation('person', 'id', 'last_name'))
+#         self.related_orders_model = self.relationModel(1)
+#
+#         self.select()
+class OrdersPersonModel(QSqlQueryModel):
+    def __init__(self, person_id):
+        super().__init__()
+        self.setQuery(f"""
+                      SELECT * FROM orders JOIN person_orders 
+                      ON orders.id = person_orders.order_id 
+                      WHERE person_orders.person_id = {person_id}
+                      """)
+
 class StaffModel(QSqlQueryModel):
     def __init__(self):
         super().__init__()
@@ -86,7 +97,9 @@ class StaffModel(QSqlQueryModel):
                       staff."staff_rank",
                       staff."category",
                       staff."person_id",
-                      person.last_name 
+                      person.last_name,
+                      person.name,
+                      person.surname
                       FROM 
                       staff LEFT JOIN person  
                       ON staff."person_id"=person.id

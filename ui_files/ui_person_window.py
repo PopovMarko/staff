@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowrSuMFn.ui'
+## Form generated from reading UI file 'person_windowXllNpg.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -25,7 +25,7 @@ class Ui_person_Dialog(object):
     def setupUi(self, person_Dialog):
         if not person_Dialog.objectName():
             person_Dialog.setObjectName(u"person_Dialog")
-        person_Dialog.resize(1060, 640)
+        person_Dialog.resize(1060, 714)
         self.gridLayout_2 = QGridLayout(person_Dialog)
         self.gridLayout_2.setObjectName(u"gridLayout_2")
         self.gridLayout = QGridLayout()
@@ -51,7 +51,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.setSizePolicy(sizePolicy1)
         self.page_5 = QWidget()
         self.page_5.setObjectName(u"page_5")
-        self.page_5.setGeometry(QRect(0, 0, 368, 448))
+        self.page_5.setGeometry(QRect(0, 0, 368, 522))
         self.verticalLayout_2 = QVBoxLayout(self.page_5)
         self.verticalLayout_2.setObjectName(u"verticalLayout_2")
         self.gridLayout_4 = QGridLayout()
@@ -111,6 +111,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.addItem(self.page_5, u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a")
         self.page_7 = QWidget()
         self.page_7.setObjectName(u"page_7")
+        self.page_7.setGeometry(QRect(0, 0, 368, 522))
         self.verticalLayout_3 = QVBoxLayout(self.page_7)
         self.verticalLayout_3.setObjectName(u"verticalLayout_3")
         self.gridLayout_5 = QGridLayout()
@@ -167,10 +168,11 @@ class Ui_person_Dialog(object):
         self.toolBox_2.addItem(self.page_7, u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442")
         self.page_8 = QWidget()
         self.page_8.setObjectName(u"page_8")
+        self.page_8.setGeometry(QRect(0, 0, 256, 522))
         self.toolBox_2.addItem(self.page_8, u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414")
         self.page_6 = QWidget()
         self.page_6.setObjectName(u"page_6")
-        self.page_6.setGeometry(QRect(0, 0, 256, 448))
+        self.page_6.setGeometry(QRect(0, 0, 256, 522))
         self.toolBox_2.addItem(self.page_6, u"\u0406\u041f\u041d")
 
         self.horizontalLayout_2.addWidget(self.toolBox_2)
@@ -195,34 +197,12 @@ class Ui_person_Dialog(object):
         self.tabWidget.setElideMode(Qt.ElideRight)
         self.tab = QWidget()
         self.tab.setObjectName(u"tab")
-        self.horizontalLayout_5 = QHBoxLayout(self.tab)
-        self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
-        self.toolBox = QToolBox(self.tab)
-        self.toolBox.setObjectName(u"toolBox")
-        self.toolBox.setLayoutDirection(Qt.LeftToRight)
-        self.page = QWidget()
-        self.page.setObjectName(u"page")
-        self.page.setGeometry(QRect(0, 0, 544, 103))
-        self.horizontalLayout_6 = QHBoxLayout(self.page)
-        self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
-        self.tableView = QTableView(self.page)
-        self.tableView.setObjectName(u"tableView")
+        self.verticalLayout_9 = QVBoxLayout(self.tab)
+        self.verticalLayout_9.setObjectName(u"verticalLayout_9")
+        self.tv_orders = QTableView(self.tab)
+        self.tv_orders.setObjectName(u"tv_orders")
 
-        self.horizontalLayout_6.addWidget(self.tableView)
-
-        self.toolBox.addItem(self.page, u"\u041f\u0440\u043e \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u043d\u0430 \u043f\u043e\u0441\u0430\u0434\u0443")
-        self.page_3 = QWidget()
-        self.page_3.setObjectName(u"page_3")
-        self.toolBox.addItem(self.page_3, u"\u041f\u0440\u043e \u043f\u0440\u0438\u0441\u0432\u043e\u0454\u043d\u043d\u044f \u0432\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u043e\u0433\u043e \u0437\u0432\u0430\u043d\u043d\u044f")
-        self.page_4 = QWidget()
-        self.page_4.setObjectName(u"page_4")
-        self.toolBox.addItem(self.page_4, u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f")
-        self.page_2 = QWidget()
-        self.page_2.setObjectName(u"page_2")
-        self.page_2.setGeometry(QRect(0, 0, 544, 103))
-        self.toolBox.addItem(self.page_2, u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f")
-
-        self.horizontalLayout_5.addWidget(self.toolBox)
+        self.verticalLayout_9.addWidget(self.tv_orders)
 
         self.tabWidget.addTab(self.tab, "")
         self.tab_4 = QWidget()
@@ -624,8 +604,7 @@ class Ui_person_Dialog(object):
         self.retranslateUi(person_Dialog)
 
         self.toolBox_2.setCurrentIndex(0)
-        self.tabWidget.setCurrentIndex(5)
-        self.toolBox.setCurrentIndex(2)
+        self.tabWidget.setCurrentIndex(0)
 
 
         QMetaObject.connectSlotsByName(person_Dialog)
@@ -651,10 +630,6 @@ class Ui_person_Dialog(object):
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_7), QCoreApplication.translate("person_Dialog", u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_8), QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_6), QCoreApplication.translate("person_Dialog", u"\u0406\u041f\u041d", None))
-        self.toolBox.setItemText(self.toolBox.indexOf(self.page), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0438\u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u043d\u0430 \u043f\u043e\u0441\u0430\u0434\u0443", None))
-        self.toolBox.setItemText(self.toolBox.indexOf(self.page_3), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0438\u0441\u0432\u043e\u0454\u043d\u043d\u044f \u0432\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u043e\u0433\u043e \u0437\u0432\u0430\u043d\u043d\u044f", None))
-        self.toolBox.setItemText(self.toolBox.indexOf(self.page_4), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u043f\u0440\u0435\u0432\u0435\u0434\u0435\u043d\u043d\u044f", None))
-        self.toolBox.setItemText(self.toolBox.indexOf(self.page_2), QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab), QCoreApplication.translate("person_Dialog", u"\u041d\u0430\u043a\u0430\u0437\u0438", None))
         self.btn_mission_add.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u043e\u0434\u0430\u0442\u0438", None))
         self.btn_mission_delete.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438", None))

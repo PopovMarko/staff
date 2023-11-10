@@ -7,7 +7,7 @@ from PySide6.QtWidgets import QDialog, QDataWidgetMapper
 
 # from PySide6.QSql import QSqlRelationalModel
 from ui_files.ui_person_window import Ui_person_Dialog
-from models import MissionsModel, PersonModel, TreatmentModel, VacationsModel
+from models import MissionsModel, OrdersModel, OrdersPersonModel, PersonModel, StaffModel, TreatmentModel, VacationsModel
 
 
 class PersonWindow(QDialog):
@@ -21,6 +21,7 @@ class PersonWindow(QDialog):
         self.set_treatments_table()
         self.set_vacation_table()
         self.set_family_table()
+        self.set_orders_table()
 
     def set_mapper(self):
         """Mapper for main frame of person window"""
@@ -42,6 +43,13 @@ class PersonWindow(QDialog):
         self.mapper.addMapping(self.ui_person.label_person_photo, 21, b"text")
         self.mapper.addMapping(self.ui_person.label_staff_name, 24, b"text")
         self.mapper.toLast() 
+
+        """Getting staff_full_name for main frame"""
+        self.staff_name_model = StaffModel()
+        filter_string = f"staff.person_id = {self.person_id}"
+        self.staff_name_model.setFilter(filter_string)
+        staff_name = self.staff_name_model.index(0, 2).data()
+        self.ui_person.label_staff_name.setText(staff_name)
 
         """
         Family section
@@ -147,3 +155,10 @@ class PersonWindow(QDialog):
         self.vacations_model.removeRow(self.ui_person.tv_vacation.currentIndex().row())
         self.vacations_model.submitAll()
 
+        """
+        Orders tab section
+        """
+
+    def set_orders_table(self):
+        self.orders_person_model = OrdersPersonModel(self.person_id)
+        self.ui_person.tv_orders.setModel(self.orders_person_model)

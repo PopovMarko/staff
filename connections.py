@@ -32,8 +32,6 @@ class Database ():
                    callsign TEXT,
                    military_id INTEGER,
                    combatant_id INTEGER,
-                   rank_order INTEGER,
-                   position_order INTEGER,
                    passport INTEGER,
                    tax_no INTEGER,
                    telephone_no TEXT,
@@ -41,18 +39,12 @@ class Database ():
                    birth_place TEXT,
                    education TEXT,
                    family INTEGER,
-                   dismiss_order INTEGER,
                    sex TEXT,
-                   relocation_order INTEGER,
                    blood_type TEXT, 
                    person_photo BLOB,
                    FOREIGN KEY (military_id) REFERENCES military_id (id),
                    FOREIGN KEY (combatant_id) REFERENCES combatant_id (id),
-                   FOREIGN KEY (rank_order) REFERENCES orders (id),
-                   FOREIGN KEY (position_order) REFERENCES orders (id),
                    FOREIGN KEY (family) REFERENCES family (id),
-                   FOREIGN KEY (dismiss_order) REFERENCES orders (id),
-                   FOREIGN KEY (relocation_order) REFERENCES orders (id),
                    FOREIGN KEY (passport) REFERENCES passport (id)
                    );""")
 
@@ -157,10 +149,14 @@ class Database ():
                   FOREIGN KEY (person_id) REFERENCES person (id)
                   );""")
 
-        # query.exec("""
-        #            CREATE VIEW IF NOT EXISTS person_staff AS 
-        #            SELECT * FROM person LEFT OUTER JOIN staff ON person.id = staff.person_id
-        #            """)
+        query.exec("""
+                   CREATE TABLE IF NOT EXISTS person_orders (
+                   person_id INTEGER,
+                   order_id INTEGER,
+                   FOREIGN KEY (person_id) REFERENCES person (id),
+                   FOREIGN KEY (order_id) REFERENCES orders (id)
+                   );""")
+
 
         query.exec("""pragma FOREIGN_KEYS = ON;""")
 
