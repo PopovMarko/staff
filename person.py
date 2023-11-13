@@ -16,14 +16,15 @@ class PersonWindow(QDialog):
         self.person_id = person_id
         self.ui_person = Ui_person_Dialog()
         self.ui_person.setupUi(self)
-        self.set_mapper()
+        self.set_person_mapper()
         self.set_missions_table()
         self.set_treatments_table()
         self.set_vacation_table()
         self.set_family_table()
         self.set_orders_table()
+        self.set_military_id_mapper()
 
-    def set_mapper(self):
+    def set_person_mapper(self):
         """Mapper for main frame of person window"""
         self.mapper = QDataWidgetMapper()
         self.person_model = PersonModel()
@@ -36,13 +37,18 @@ class PersonWindow(QDialog):
         self.mapper.addMapping(self.ui_person.label_person_name, 1, b"text")
         self.mapper.addMapping(self.ui_person.label_person_surname, 2, b"text")
         self.mapper.addMapping(self.ui_person.label_person_callsign, 5, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_birth_date, 13, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_tel, 12, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_bloodtype, 20, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_sex, 17, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_photo, 21, b"text")
-        self.mapper.addMapping(self.ui_person.label_staff_name, 24, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_birth_date, 11, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_tel, 10, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_bloodtype, 16, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_sex, 15, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_photo, 17, b"text")
+        # self.mapper.addMapping(self.ui_person.label_staff_name, 24, b"text")
+        self.mapper.addMapping(self.ui_person.te_education, 13)
         self.mapper.toLast() 
+
+        """Buttons bindings for education section"""
+        self.ui_person.btn_save_education.clicked.connect(self.save_education)
+        self.ui_person.btn_cancel_education.clicked.connect(self.mapper.revert)
 
         """Getting staff_full_name for main frame"""
         self.staff_name_model = StaffModel()
@@ -50,6 +56,10 @@ class PersonWindow(QDialog):
         self.staff_name_model.setFilter(filter_string)
         staff_name = self.staff_name_model.index(0, 2).data()
         self.ui_person.label_staff_name.setText(staff_name)
+
+    def save_education(self):
+        logger.debug(self.mapper.submit())
+        logger.debug(self.person_model.submitAll())
 
         """
         Family section
@@ -60,7 +70,7 @@ class PersonWindow(QDialog):
         self.family_mapper = QDataWidgetMapper()
         self.family_mapper.setModel(self.person_model.family_related_model)
         self.family_mapper.setSubmitPolicy(QDataWidgetMapper.SubmitPolicy.ManualSubmit)
-        person_fk_family = self.person_model.data(self.person_model.index(0, 16))
+        person_fk_family = self.person_model.data(self.person_model.index(0, 14))
         if not person_fk_family:
             self.person_model.family_related_model.insertRow(self.person_model.family_related_model.rowCount())
             family_row_number = self.person_model.family_related_model.rowCount()
@@ -70,10 +80,10 @@ class PersonWindow(QDialog):
             self.person_model.family_related_model.submitAll()
             family_id = self.person_model.family_related_model.data(family_id_index)
             self.person_model.select()
-            self.person_model.setData(self.person_model.index(0, 16), family_id)
+            self.person_model.setData(self.person_model.index(0, 14), family_id)
             self.person_model.submitAll()
         self.person_model.family_related_model.setFilter(
-                f"family.id = '{self.person_model.data(self.person_model.index(0, 16))}'")
+                f"family.id = '{self.person_model.data(self.person_model.index(0, 14))}'")
         self.family_mapper.addMapping(self.ui_person.pt_parents, 1)
         self.family_mapper.addMapping(self.ui_person.pt_parent_address,2)
         self.family_mapper.addMapping(self.ui_person.pt_wife, 3, b"plainText")
@@ -84,10 +94,10 @@ class PersonWindow(QDialog):
 
         """Buttons bindings"""
 
-        self.ui_person.btn_family_save.clicked.connect(self.save)
+        self.ui_person.btn_family_save.clicked.connect(self.save_family)
         self.ui_person.btn_family_cancel.clicked.connect(self.family_mapper.revert)
 
-    def save(self):
+    def save_family(self):
         self.family_mapper.submit()
         self.person_model.family_related_model.submitAll()
 
@@ -162,3 +172,30 @@ class PersonWindow(QDialog):
     def set_orders_table(self):
         self.orders_person_model = OrdersPersonModel(self.person_id)
         self.ui_person.tv_orders.setModel(self.orders_person_model)
+
+        """
+        Military ID section
+        """
+
+    def set_military_id_mapper(self):
+        self.military_id_mapper = QDataWidgetMapper()
+        self.military_id_mapper.setModel(self.person_model.military_id_related_model)
+        person_fk_mil = self.person_model.index(0,6).data()
+        self.person_model.military_id_related_model.setFilter(f"military_id.id = {person_fk_mil}")
+        self.military_id_mapper.addMapping(self.ui_person.tl_mil_serial, 1, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tl_mil_number, 2, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tl_issue_date, 3, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tb_mil_issue_dep, 4, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tl_serv_type, 5, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tb_engage_dep, 6, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tl_engage_date, 7, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tl_dissmiss_date, 8, b"text")
+        self.military_id_mapper.toLast()
+
+
+
+
+
+
+        
+

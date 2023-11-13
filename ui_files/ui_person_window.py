@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowXllNpg.ui'
+## Form generated from reading UI file 'person_windowQQxPsP.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -52,61 +52,91 @@ class Ui_person_Dialog(object):
         self.page_5 = QWidget()
         self.page_5.setObjectName(u"page_5")
         self.page_5.setGeometry(QRect(0, 0, 368, 522))
-        self.verticalLayout_2 = QVBoxLayout(self.page_5)
-        self.verticalLayout_2.setObjectName(u"verticalLayout_2")
-        self.gridLayout_4 = QGridLayout()
-        self.gridLayout_4.setObjectName(u"gridLayout_4")
+        self.formLayout_2 = QFormLayout(self.page_5)
+        self.formLayout_2.setObjectName(u"formLayout_2")
         self.label_5 = QLabel(self.page_5)
         self.label_5.setObjectName(u"label_5")
 
-        self.gridLayout_4.addWidget(self.label_5, 0, 0, 1, 1)
+        self.formLayout_2.setWidget(0, QFormLayout.LabelRole, self.label_5)
 
-        self.label_11 = QLabel(self.page_5)
-        self.label_11.setObjectName(u"label_11")
+        self.tl_mil_serial = QLabel(self.page_5)
+        self.tl_mil_serial.setObjectName(u"tl_mil_serial")
 
-        self.gridLayout_4.addWidget(self.label_11, 0, 1, 1, 1)
+        self.formLayout_2.setWidget(0, QFormLayout.FieldRole, self.tl_mil_serial)
 
         self.label_6 = QLabel(self.page_5)
         self.label_6.setObjectName(u"label_6")
 
-        self.gridLayout_4.addWidget(self.label_6, 1, 0, 1, 1)
+        self.formLayout_2.setWidget(1, QFormLayout.LabelRole, self.label_6)
 
-        self.label_12 = QLabel(self.page_5)
-        self.label_12.setObjectName(u"label_12")
+        self.tl_mil_number = QLabel(self.page_5)
+        self.tl_mil_number.setObjectName(u"tl_mil_number")
 
-        self.gridLayout_4.addWidget(self.label_12, 1, 1, 1, 1)
+        self.formLayout_2.setWidget(1, QFormLayout.FieldRole, self.tl_mil_number)
 
         self.label_8 = QLabel(self.page_5)
         self.label_8.setObjectName(u"label_8")
 
-        self.gridLayout_4.addWidget(self.label_8, 2, 0, 1, 1)
+        self.formLayout_2.setWidget(2, QFormLayout.LabelRole, self.label_8)
 
         self.label_10 = QLabel(self.page_5)
         self.label_10.setObjectName(u"label_10")
 
-        self.gridLayout_4.addWidget(self.label_10, 3, 0, 1, 1)
+        self.formLayout_2.setWidget(3, QFormLayout.LabelRole, self.label_10)
+
+        self.tl_issue_date = QLabel(self.page_5)
+        self.tl_issue_date.setObjectName(u"tl_issue_date")
+
+        self.formLayout_2.setWidget(3, QFormLayout.FieldRole, self.tl_issue_date)
+
+        self.label_27 = QLabel(self.page_5)
+        self.label_27.setObjectName(u"label_27")
+
+        self.formLayout_2.setWidget(4, QFormLayout.LabelRole, self.label_27)
+
+        self.tl_serv_type = QLabel(self.page_5)
+        self.tl_serv_type.setObjectName(u"tl_serv_type")
+
+        self.formLayout_2.setWidget(4, QFormLayout.FieldRole, self.tl_serv_type)
+
+        self.label_29 = QLabel(self.page_5)
+        self.label_29.setObjectName(u"label_29")
+
+        self.formLayout_2.setWidget(5, QFormLayout.LabelRole, self.label_29)
+
+        self.label_11 = QLabel(self.page_5)
+        self.label_11.setObjectName(u"label_11")
+
+        self.formLayout_2.setWidget(6, QFormLayout.LabelRole, self.label_11)
+
+        self.tl_engage_date = QLabel(self.page_5)
+        self.tl_engage_date.setObjectName(u"tl_engage_date")
+
+        self.formLayout_2.setWidget(6, QFormLayout.FieldRole, self.tl_engage_date)
 
         self.label_14 = QLabel(self.page_5)
         self.label_14.setObjectName(u"label_14")
 
-        self.gridLayout_4.addWidget(self.label_14, 3, 1, 1, 1)
+        self.formLayout_2.setWidget(7, QFormLayout.LabelRole, self.label_14)
 
-        self.textBrowser = QTextBrowser(self.page_5)
-        self.textBrowser.setObjectName(u"textBrowser")
-        sizePolicy2 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
-        sizePolicy2.setHorizontalStretch(0)
-        sizePolicy2.setVerticalStretch(0)
-        sizePolicy2.setHeightForWidth(self.textBrowser.sizePolicy().hasHeightForWidth())
-        self.textBrowser.setSizePolicy(sizePolicy2)
+        self.tl_dissmiss_date = QLabel(self.page_5)
+        self.tl_dissmiss_date.setObjectName(u"tl_dissmiss_date")
 
-        self.gridLayout_4.addWidget(self.textBrowser, 2, 1, 1, 1)
+        self.formLayout_2.setWidget(7, QFormLayout.FieldRole, self.tl_dissmiss_date)
 
+        self.tb_mil_issue_dep = QPlainTextEdit(self.page_5)
+        self.tb_mil_issue_dep.setObjectName(u"tb_mil_issue_dep")
+        sizePolicy1.setHeightForWidth(self.tb_mil_issue_dep.sizePolicy().hasHeightForWidth())
+        self.tb_mil_issue_dep.setSizePolicy(sizePolicy1)
 
-        self.verticalLayout_2.addLayout(self.gridLayout_4)
+        self.formLayout_2.setWidget(2, QFormLayout.FieldRole, self.tb_mil_issue_dep)
 
-        self.verticalSpacer_2 = QSpacerItem(20, 143, QSizePolicy.Minimum, QSizePolicy.Expanding)
+        self.tb_engage_dep = QPlainTextEdit(self.page_5)
+        self.tb_engage_dep.setObjectName(u"tb_engage_dep")
+        sizePolicy1.setHeightForWidth(self.tb_engage_dep.sizePolicy().hasHeightForWidth())
+        self.tb_engage_dep.setSizePolicy(sizePolicy1)
 
-        self.verticalLayout_2.addItem(self.verticalSpacer_2)
+        self.formLayout_2.setWidget(5, QFormLayout.FieldRole, self.tb_engage_dep)
 
         self.toolBox_2.addItem(self.page_5, u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a")
         self.page_7 = QWidget()
@@ -153,6 +183,9 @@ class Ui_person_Dialog(object):
 
         self.textBrowser_2 = QTextBrowser(self.page_7)
         self.textBrowser_2.setObjectName(u"textBrowser_2")
+        sizePolicy2 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
+        sizePolicy2.setHorizontalStretch(0)
+        sizePolicy2.setVerticalStretch(0)
         sizePolicy2.setHeightForWidth(self.textBrowser_2.sizePolicy().hasHeightForWidth())
         self.textBrowser_2.setSizePolicy(sizePolicy2)
 
@@ -324,6 +357,32 @@ class Ui_person_Dialog(object):
         self.tabWidget.addTab(self.tab_3, "")
         self.tab_7 = QWidget()
         self.tab_7.setObjectName(u"tab_7")
+        self.verticalLayout_2 = QVBoxLayout(self.tab_7)
+        self.verticalLayout_2.setObjectName(u"verticalLayout_2")
+        self.te_education = QPlainTextEdit(self.tab_7)
+        self.te_education.setObjectName(u"te_education")
+
+        self.verticalLayout_2.addWidget(self.te_education)
+
+        self.horizontalLayout_5 = QHBoxLayout()
+        self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
+        self.horizontalSpacer_5 = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
+
+        self.horizontalLayout_5.addItem(self.horizontalSpacer_5)
+
+        self.btn_cancel_education = QPushButton(self.tab_7)
+        self.btn_cancel_education.setObjectName(u"btn_cancel_education")
+
+        self.horizontalLayout_5.addWidget(self.btn_cancel_education)
+
+        self.btn_save_education = QPushButton(self.tab_7)
+        self.btn_save_education.setObjectName(u"btn_save_education")
+
+        self.horizontalLayout_5.addWidget(self.btn_save_education)
+
+
+        self.verticalLayout_2.addLayout(self.horizontalLayout_5)
+
         self.tabWidget.addTab(self.tab_7, "")
         self.tab_5 = QWidget()
         self.tab_5.setObjectName(u"tab_5")
@@ -604,7 +663,7 @@ class Ui_person_Dialog(object):
         self.retranslateUi(person_Dialog)
 
         self.toolBox_2.setCurrentIndex(0)
-        self.tabWidget.setCurrentIndex(0)
+        self.tabWidget.setCurrentIndex(4)
 
 
         QMetaObject.connectSlotsByName(person_Dialog)
@@ -613,12 +672,19 @@ class Ui_person_Dialog(object):
     def retranslateUi(self, person_Dialog):
         person_Dialog.setWindowTitle(QCoreApplication.translate("person_Dialog", u"Dialog", None))
         self.label_5.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0435\u0440\u0456\u044f ", None))
-        self.label_11.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.tl_mil_serial.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
         self.label_6.setText(QCoreApplication.translate("person_Dialog", u"\u041d\u043e\u043c\u0435\u0440", None))
-        self.label_12.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.tl_mil_number.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
         self.label_8.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043d\u0438\u0439", None))
         self.label_10.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u0432\u0438\u0434\u0430\u0447\u0438", None))
-        self.label_14.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.tl_issue_date.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_27.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0438\u043f \u043f\u0440\u0438\u0437\u043e\u0432\u0443", None))
+        self.tl_serv_type.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_29.setText(QCoreApplication.translate("person_Dialog", u"\u041a\u0438\u043c \u043f\u0440\u0438\u0437\u0432\u0430\u043d\u0438\u0439", None))
+        self.label_11.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u043f\u0440\u0438\u0437\u043e\u0432\u0443", None))
+        self.tl_engage_date.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_14.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f", None))
+        self.tl_dissmiss_date.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e\u0445\u043e\u0434\u0438\u0442\u044c \u0441\u043b\u0443\u0436\u0431\u0443", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_5), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a", None))
         self.label_13.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0435\u0440\u0456\u044f ", None))
         self.label_15.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
@@ -646,6 +712,8 @@ class Ui_person_Dialog(object):
         self.btn_treatment_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
         self.btn_treatment_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_3), QCoreApplication.translate("person_Dialog", u"\u041b\u0456\u043a\u0443\u0432\u0430\u043d\u043d\u044f", None))
+        self.btn_cancel_education.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
+        self.btn_save_education.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_7), QCoreApplication.translate("person_Dialog", u"\u041e\u0441\u0432\u0456\u0442\u0430", None))
         self.label_4.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0440\u0443\u0436\u0438\u043d\u0430 / \u0427\u043e\u043b\u043e\u0432\u0456\u043a", None))
         self.label_25.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0435\u043b\u0435\u0444\u043e\u043d", None))
