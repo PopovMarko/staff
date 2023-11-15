@@ -23,6 +23,7 @@ class PersonWindow(QDialog):
         self.set_family_table()
         self.set_orders_table()
         self.set_military_id_mapper()
+        self.set_passport_mapper()
 
     def set_person_mapper(self):
         """Mapper for main frame of person window"""
@@ -32,18 +33,18 @@ class PersonWindow(QDialog):
         self.person_model.select()
         self.mapper.setModel(self.person_model)
         self.mapper.setSubmitPolicy(QDataWidgetMapper.SubmitPolicy.ManualSubmit)
-        self.mapper.addMapping(self.ui_person.label_person_rank, 4, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_last_name, 3, b"text")
         self.mapper.addMapping(self.ui_person.label_person_name, 1, b"text")
         self.mapper.addMapping(self.ui_person.label_person_surname, 2, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_last_name, 3, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_rank, 4, b"text")
         self.mapper.addMapping(self.ui_person.label_person_callsign, 5, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_birth_date, 11, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_tax_no, 9, b"text")
         self.mapper.addMapping(self.ui_person.label_person_tel, 10, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_bloodtype, 16, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_sex, 15, b"text")
-        self.mapper.addMapping(self.ui_person.label_person_photo, 17, b"text")
-        # self.mapper.addMapping(self.ui_person.label_staff_name, 24, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_birth_date, 11, b"text")
         self.mapper.addMapping(self.ui_person.te_education, 13)
+        self.mapper.addMapping(self.ui_person.label_person_sex, 15, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_bloodtype, 16, b"text")
+        self.mapper.addMapping(self.ui_person.label_person_photo, 17, b"text")
         self.mapper.toLast() 
 
         """Buttons bindings for education section"""
@@ -58,8 +59,8 @@ class PersonWindow(QDialog):
         self.ui_person.label_staff_name.setText(staff_name)
 
     def save_education(self):
-        logger.debug(self.mapper.submit())
-        logger.debug(self.person_model.submitAll())
+        self.mapper.submit()
+        self.person_model.submitAll()
 
         """
         Family section
@@ -185,13 +186,41 @@ class PersonWindow(QDialog):
         self.military_id_mapper.addMapping(self.ui_person.tl_mil_serial, 1, b"text")
         self.military_id_mapper.addMapping(self.ui_person.tl_mil_number, 2, b"text")
         self.military_id_mapper.addMapping(self.ui_person.tl_issue_date, 3, b"text")
-        self.military_id_mapper.addMapping(self.ui_person.tb_mil_issue_dep, 4, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tb_mil_issue_dep, 4)
         self.military_id_mapper.addMapping(self.ui_person.tl_serv_type, 5, b"text")
-        self.military_id_mapper.addMapping(self.ui_person.tb_engage_dep, 6, b"text")
+        self.military_id_mapper.addMapping(self.ui_person.tb_engage_dep, 6)
         self.military_id_mapper.addMapping(self.ui_person.tl_engage_date, 7, b"text")
         self.military_id_mapper.addMapping(self.ui_person.tl_dissmiss_date, 8, b"text")
         self.military_id_mapper.toLast()
 
+        """
+        Passport section
+        """
+
+    def set_passport_mapper(self):
+        self.passport_mapper = QDataWidgetMapper()
+        self.passport_mapper.setModel(self.person_model.passport_related_model)
+        person_fk_passport = self.person_model.index(0, 8).data()
+        self.person_model.passport_related_model.setFilter(f"passport.id = {person_fk_passport}")
+        self.passport_mapper.addMapping(self.ui_person.label_passport_serial, 1, b"text")
+        self.passport_mapper.addMapping(self.ui_person.label_passport_number, 2, b"text")
+        self.passport_mapper.addMapping(self.ui_person.label_passport_issdate, 3, b"text")
+        self.passport_mapper.addMapping(self.ui_person.tb_passport_issdep, 4)
+        self.passport_mapper.toLast()
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
 
 
 

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowQQxPsP.ui'
+## Form generated from reading UI file 'person_windowXVOMeP.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -25,7 +25,7 @@ class Ui_person_Dialog(object):
     def setupUi(self, person_Dialog):
         if not person_Dialog.objectName():
             person_Dialog.setObjectName(u"person_Dialog")
-        person_Dialog.resize(1060, 714)
+        person_Dialog.resize(1060, 738)
         self.gridLayout_2 = QGridLayout(person_Dialog)
         self.gridLayout_2.setObjectName(u"gridLayout_2")
         self.gridLayout = QGridLayout()
@@ -51,7 +51,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.setSizePolicy(sizePolicy1)
         self.page_5 = QWidget()
         self.page_5.setObjectName(u"page_5")
-        self.page_5.setGeometry(QRect(0, 0, 368, 522))
+        self.page_5.setGeometry(QRect(0, 0, 368, 546))
         self.formLayout_2 = QFormLayout(self.page_5)
         self.formLayout_2.setObjectName(u"formLayout_2")
         self.label_5 = QLabel(self.page_5)
@@ -141,7 +141,7 @@ class Ui_person_Dialog(object):
         self.toolBox_2.addItem(self.page_5, u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a")
         self.page_7 = QWidget()
         self.page_7.setObjectName(u"page_7")
-        self.page_7.setGeometry(QRect(0, 0, 368, 522))
+        self.page_7.setGeometry(QRect(0, 0, 368, 546))
         self.verticalLayout_3 = QVBoxLayout(self.page_7)
         self.verticalLayout_3.setObjectName(u"verticalLayout_3")
         self.gridLayout_5 = QGridLayout()
@@ -151,20 +151,20 @@ class Ui_person_Dialog(object):
 
         self.gridLayout_5.addWidget(self.label_13, 0, 0, 1, 1)
 
-        self.label_15 = QLabel(self.page_7)
-        self.label_15.setObjectName(u"label_15")
+        self.label_passport_serial = QLabel(self.page_7)
+        self.label_passport_serial.setObjectName(u"label_passport_serial")
 
-        self.gridLayout_5.addWidget(self.label_15, 0, 1, 1, 1)
+        self.gridLayout_5.addWidget(self.label_passport_serial, 0, 1, 1, 1)
 
         self.label_16 = QLabel(self.page_7)
         self.label_16.setObjectName(u"label_16")
 
         self.gridLayout_5.addWidget(self.label_16, 1, 0, 1, 1)
 
-        self.label_17 = QLabel(self.page_7)
-        self.label_17.setObjectName(u"label_17")
+        self.label_passport_number = QLabel(self.page_7)
+        self.label_passport_number.setObjectName(u"label_passport_number")
 
-        self.gridLayout_5.addWidget(self.label_17, 1, 1, 1, 1)
+        self.gridLayout_5.addWidget(self.label_passport_number, 1, 1, 1, 1)
 
         self.label_18 = QLabel(self.page_7)
         self.label_18.setObjectName(u"label_18")
@@ -176,20 +176,20 @@ class Ui_person_Dialog(object):
 
         self.gridLayout_5.addWidget(self.label_19, 3, 0, 1, 1)
 
-        self.label_20 = QLabel(self.page_7)
-        self.label_20.setObjectName(u"label_20")
+        self.label_passport_issdate = QLabel(self.page_7)
+        self.label_passport_issdate.setObjectName(u"label_passport_issdate")
 
-        self.gridLayout_5.addWidget(self.label_20, 3, 1, 1, 1)
+        self.gridLayout_5.addWidget(self.label_passport_issdate, 3, 1, 1, 1)
 
-        self.textBrowser_2 = QTextBrowser(self.page_7)
-        self.textBrowser_2.setObjectName(u"textBrowser_2")
+        self.tb_passport_issdep = QTextBrowser(self.page_7)
+        self.tb_passport_issdep.setObjectName(u"tb_passport_issdep")
         sizePolicy2 = QSizePolicy(QSizePolicy.Minimum, QSizePolicy.Minimum)
         sizePolicy2.setHorizontalStretch(0)
         sizePolicy2.setVerticalStretch(0)
-        sizePolicy2.setHeightForWidth(self.textBrowser_2.sizePolicy().hasHeightForWidth())
-        self.textBrowser_2.setSizePolicy(sizePolicy2)
+        sizePolicy2.setHeightForWidth(self.tb_passport_issdep.sizePolicy().hasHeightForWidth())
+        self.tb_passport_issdep.setSizePolicy(sizePolicy2)
 
-        self.gridLayout_5.addWidget(self.textBrowser_2, 2, 1, 1, 1)
+        self.gridLayout_5.addWidget(self.tb_passport_issdep, 2, 1, 1, 1)
 
 
         self.verticalLayout_3.addLayout(self.gridLayout_5)
@@ -201,11 +201,11 @@ class Ui_person_Dialog(object):
         self.toolBox_2.addItem(self.page_7, u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442")
         self.page_8 = QWidget()
         self.page_8.setObjectName(u"page_8")
-        self.page_8.setGeometry(QRect(0, 0, 256, 522))
+        self.page_8.setGeometry(QRect(0, 0, 256, 546))
         self.toolBox_2.addItem(self.page_8, u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414")
         self.page_6 = QWidget()
         self.page_6.setObjectName(u"page_6")
-        self.page_6.setGeometry(QRect(0, 0, 256, 522))
+        self.page_6.setGeometry(QRect(0, 0, 256, 546))
         self.toolBox_2.addItem(self.page_6, u"\u0406\u041f\u041d")
 
         self.horizontalLayout_2.addWidget(self.toolBox_2)
@@ -595,56 +595,66 @@ class Ui_person_Dialog(object):
 
         self.gridLayout_3 = QGridLayout()
         self.gridLayout_3.setObjectName(u"gridLayout_3")
-        self.label = QLabel(self.frame_2)
-        self.label.setObjectName(u"label")
-        self.label.setLayoutDirection(Qt.LeftToRight)
+        self.label_person_sex = QLabel(self.frame_2)
+        self.label_person_sex.setObjectName(u"label_person_sex")
 
-        self.gridLayout_3.addWidget(self.label, 0, 0, 1, 1)
-
-        self.label_2 = QLabel(self.frame_2)
-        self.label_2.setObjectName(u"label_2")
-
-        self.gridLayout_3.addWidget(self.label_2, 2, 0, 1, 1)
-
-        self.label_person_bloodtype = QLabel(self.frame_2)
-        self.label_person_bloodtype.setObjectName(u"label_person_bloodtype")
-
-        self.gridLayout_3.addWidget(self.label_person_bloodtype, 3, 1, 1, 1)
+        self.gridLayout_3.addWidget(self.label_person_sex, 4, 1, 1, 1)
 
         self.label_person_birth_date = QLabel(self.frame_2)
         self.label_person_birth_date.setObjectName(u"label_person_birth_date")
 
         self.gridLayout_3.addWidget(self.label_person_birth_date, 1, 1, 1, 1)
 
-        self.label_9 = QLabel(self.frame_2)
-        self.label_9.setObjectName(u"label_9")
+        self.label = QLabel(self.frame_2)
+        self.label.setObjectName(u"label")
+        self.label.setLayoutDirection(Qt.LeftToRight)
 
-        self.gridLayout_3.addWidget(self.label_9, 3, 0, 1, 1)
-
-        self.label_person_callsign = QLabel(self.frame_2)
-        self.label_person_callsign.setObjectName(u"label_person_callsign")
-
-        self.gridLayout_3.addWidget(self.label_person_callsign, 0, 1, 1, 1)
+        self.gridLayout_3.addWidget(self.label, 0, 0, 1, 1)
 
         self.label_7 = QLabel(self.frame_2)
         self.label_7.setObjectName(u"label_7")
 
         self.gridLayout_3.addWidget(self.label_7, 1, 0, 1, 1)
 
-        self.label_person_tel = QLabel(self.frame_2)
-        self.label_person_tel.setObjectName(u"label_person_tel")
+        self.label_person_callsign = QLabel(self.frame_2)
+        self.label_person_callsign.setObjectName(u"label_person_callsign")
 
-        self.gridLayout_3.addWidget(self.label_person_tel, 2, 1, 1, 1)
+        self.gridLayout_3.addWidget(self.label_person_callsign, 0, 1, 1, 1)
+
+        self.label_2 = QLabel(self.frame_2)
+        self.label_2.setObjectName(u"label_2")
+
+        self.gridLayout_3.addWidget(self.label_2, 2, 0, 1, 1)
+
+        self.label_9 = QLabel(self.frame_2)
+        self.label_9.setObjectName(u"label_9")
+
+        self.gridLayout_3.addWidget(self.label_9, 3, 0, 1, 1)
 
         self.label_3 = QLabel(self.frame_2)
         self.label_3.setObjectName(u"label_3")
 
         self.gridLayout_3.addWidget(self.label_3, 4, 0, 1, 1)
 
-        self.label_person_sex = QLabel(self.frame_2)
-        self.label_person_sex.setObjectName(u"label_person_sex")
+        self.label_person_bloodtype = QLabel(self.frame_2)
+        self.label_person_bloodtype.setObjectName(u"label_person_bloodtype")
 
-        self.gridLayout_3.addWidget(self.label_person_sex, 4, 1, 1, 1)
+        self.gridLayout_3.addWidget(self.label_person_bloodtype, 3, 1, 1, 1)
+
+        self.label_person_tel = QLabel(self.frame_2)
+        self.label_person_tel.setObjectName(u"label_person_tel")
+
+        self.gridLayout_3.addWidget(self.label_person_tel, 2, 1, 1, 1)
+
+        self.label_12 = QLabel(self.frame_2)
+        self.label_12.setObjectName(u"label_12")
+
+        self.gridLayout_3.addWidget(self.label_12, 5, 0, 1, 1)
+
+        self.label_person_tax_no = QLabel(self.frame_2)
+        self.label_person_tax_no.setObjectName(u"label_person_tax_no")
+
+        self.gridLayout_3.addWidget(self.label_person_tax_no, 5, 1, 1, 1)
 
 
         self.verticalLayout.addLayout(self.gridLayout_3)
@@ -662,7 +672,7 @@ class Ui_person_Dialog(object):
 
         self.retranslateUi(person_Dialog)
 
-        self.toolBox_2.setCurrentIndex(0)
+        self.toolBox_2.setCurrentIndex(1)
         self.tabWidget.setCurrentIndex(4)
 
 
@@ -687,12 +697,12 @@ class Ui_person_Dialog(object):
         self.tl_dissmiss_date.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u0440\u043e\u0445\u043e\u0434\u0438\u0442\u044c \u0441\u043b\u0443\u0436\u0431\u0443", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_5), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0439\u0441\u044c\u043a\u043e\u0432\u0438\u0439 \u043a\u0432\u0438\u0442\u043e\u043a", None))
         self.label_13.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0435\u0440\u0456\u044f ", None))
-        self.label_15.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_passport_serial.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
         self.label_16.setText(QCoreApplication.translate("person_Dialog", u"\u041d\u043e\u043c\u0435\u0440", None))
-        self.label_17.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_passport_number.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
         self.label_18.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043d\u0438\u0439", None))
         self.label_19.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u0430\u0442\u0430 \u0432\u0438\u0434\u0430\u0447\u0438", None))
-        self.label_20.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
+        self.label_passport_issdate.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_7), QCoreApplication.translate("person_Dialog", u"\u041f\u0430\u0441\u043f\u043e\u0440\u0442", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_8), QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0441\u0432\u0456\u0434\u0447\u0435\u043d\u043d\u044f \u0423\u0411\u0414", None))
         self.toolBox_2.setItemText(self.toolBox_2.indexOf(self.page_6), QCoreApplication.translate("person_Dialog", u"\u0406\u041f\u041d", None))
@@ -731,15 +741,17 @@ class Ui_person_Dialog(object):
         self.label_person_last_name.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0440\u043e\u0444\u0438\u043c\u0447\u0443\u043a", None))
         self.label_person_name.setText(QCoreApplication.translate("person_Dialog", u"\u041e\u043b\u0435\u0433", None))
         self.label_person_surname.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u043a\u0442\u043e\u0440\u043e\u0432\u0438\u0447", None))
-        self.label.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0437\u0438\u0432\u043d\u0438\u0439", None))
-        self.label_2.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0435\u043b\u0435\u0444\u043e\u043d", None))
-        self.label_person_bloodtype.setText(QCoreApplication.translate("person_Dialog", u"2+", None))
-        self.label_person_birth_date.setText(QCoreApplication.translate("person_Dialog", u"22.10.1999", None))
-        self.label_9.setText(QCoreApplication.translate("person_Dialog", u"\u0413\u0440\u0443\u043f\u0430 \u043a\u0440\u043e\u0432\u0456", None))
-        self.label_person_callsign.setText(QCoreApplication.translate("person_Dialog", u"\u0428\u0442\u0443\u0440\u043c\u0430\u043d", None))
-        self.label_7.setText(QCoreApplication.translate("person_Dialog", u"\u0434\u0430\u0442\u0430 \u043d\u0430\u0440\u043e\u0434\u0436\u0435\u043d\u043d\u044f", None))
-        self.label_person_tel.setText(QCoreApplication.translate("person_Dialog", u"0673451287", None))
-        self.label_3.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0442\u0430\u0442\u044c", None))
         self.label_person_sex.setText(QCoreApplication.translate("person_Dialog", u"\u0447", None))
+        self.label_person_birth_date.setText(QCoreApplication.translate("person_Dialog", u"22.10.1999", None))
+        self.label.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u043e\u0437\u0438\u0432\u043d\u0438\u0439", None))
+        self.label_7.setText(QCoreApplication.translate("person_Dialog", u"\u0434\u0430\u0442\u0430 \u043d\u0430\u0440\u043e\u0434\u0436\u0435\u043d\u043d\u044f", None))
+        self.label_person_callsign.setText(QCoreApplication.translate("person_Dialog", u"\u0428\u0442\u0443\u0440\u043c\u0430\u043d", None))
+        self.label_2.setText(QCoreApplication.translate("person_Dialog", u"\u0422\u0435\u043b\u0435\u0444\u043e\u043d", None))
+        self.label_9.setText(QCoreApplication.translate("person_Dialog", u"\u0413\u0440\u0443\u043f\u0430 \u043a\u0440\u043e\u0432\u0456", None))
+        self.label_3.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u0442\u0430\u0442\u044c", None))
+        self.label_person_bloodtype.setText(QCoreApplication.translate("person_Dialog", u"2+", None))
+        self.label_person_tel.setText(QCoreApplication.translate("person_Dialog", u"0673451287", None))
+        self.label_12.setText(QCoreApplication.translate("person_Dialog", u"\u0406\u041f\u041d", None))
+        self.label_person_tax_no.setText(QCoreApplication.translate("person_Dialog", u"TextLabel", None))
     # retranslateUi
 

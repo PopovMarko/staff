@@ -157,6 +157,17 @@ class Database ():
                    FOREIGN KEY (order_id) REFERENCES orders (id)
                    );""")
 
+        query.exec("""
+                   CREATE TABLE IF NOT EXISTS weapons (
+                   id INTEGER PRIMARY KEY AUTOINCREMENT,
+                   person_id INTEGER,
+                   name TEXT,
+                   type TEXT,
+                   number TEXT,
+                   manufac_date DATE,
+                   FOREIGN KEY (person_id) REFERENCES person (id)
+                   );""")
+
 
         query.exec("""pragma FOREIGN_KEYS = ON;""")
 

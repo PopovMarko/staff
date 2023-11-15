@@ -17,9 +17,10 @@ class PersonModel(QSqlRelationalTableModel):
         self.setTable('person')
         self.setRelation(6, QSqlRelation('military_id', 'id', 'id'))
         self.setRelation(7, QSqlRelation('combatant_id', 'id', 'number'))
-        self.setRelation(8, QSqlRelation('passport', 'id', 'number'))
+        self.setRelation(8, QSqlRelation('passport', 'id', 'id'))
         self.setRelation(14, QSqlRelation('family', 'id', 'id'))
         self.military_id_related_model = self.relationModel(6)
+        self.passport_related_model = self.relationModel(8)
         self.family_related_model = self.relationModel(14)
         self.select()
 
