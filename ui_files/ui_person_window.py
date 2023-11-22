@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 ################################################################################
-## Form generated from reading UI file 'person_windowXVOMeP.ui'
+## Form generated from reading UI file 'person_windowDfGReC.ui'
 ##
 ## Created by: Qt User Interface Compiler version 6.6.0
 ##
@@ -331,6 +331,11 @@ class Ui_person_Dialog(object):
         self.btn_treatment_add.setObjectName(u"btn_treatment_add")
 
         self.horizontalLayout_10.addWidget(self.btn_treatment_add)
+
+        self.btn_treatment_view = QPushButton(self.tab_3)
+        self.btn_treatment_view.setObjectName(u"btn_treatment_view")
+
+        self.horizontalLayout_10.addWidget(self.btn_treatment_view)
 
         self.horizontalSpacer_2 = QSpacerItem(40, 20, QSizePolicy.Expanding, QSizePolicy.Minimum)
 
@@ -672,8 +677,8 @@ class Ui_person_Dialog(object):
 
         self.retranslateUi(person_Dialog)
 
-        self.toolBox_2.setCurrentIndex(1)
-        self.tabWidget.setCurrentIndex(4)
+        self.toolBox_2.setCurrentIndex(3)
+        self.tabWidget.setCurrentIndex(3)
 
 
         QMetaObject.connectSlotsByName(person_Dialog)
@@ -718,6 +723,7 @@ class Ui_person_Dialog(object):
         self.btn_vacation_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))
         self.tabWidget.setTabText(self.tabWidget.indexOf(self.tab_2), QCoreApplication.translate("person_Dialog", u"\u0412\u0456\u0434\u043f\u0443\u0441\u0442\u043a\u0438", None))
         self.btn_treatment_add.setText(QCoreApplication.translate("person_Dialog", u"\u0414\u043e\u0434\u0430\u0442\u0438", None))
+        self.btn_treatment_view.setText(QCoreApplication.translate("person_Dialog", u"\u041f\u0435\u0440\u0435\u0433\u043b\u044f\u043d\u0443\u0442\u0438", None))
         self.btn_treatment_delete.setText(QCoreApplication.translate("person_Dialog", u"\u0412\u0438\u0434\u0430\u043b\u0438\u0442\u0438", None))
         self.btn_treatment_cancel.setText(QCoreApplication.translate("person_Dialog", u"\u0421\u043a\u0430\u0441\u0443\u0432\u0430\u0442\u0438", None))
         self.btn_treatment_save.setText(QCoreApplication.translate("person_Dialog", u"\u0417\u0431\u0435\u0440\u0456\u0433\u0442\u0438", None))

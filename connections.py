@@ -118,6 +118,7 @@ class Database ():
                    end_date DATE,
                    diagnosis TEXT,
                    solution TEXT,
+                   epicrisis BLOB,
                    FOREIGN KEY (person_id) REFERENCES person (id)
                    );""")
 

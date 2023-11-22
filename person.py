@@ -122,9 +122,13 @@ class PersonWindow(QDialog):
         self.treatments_model = TreatmentModel()
         self.ui_person.tv_treatment.setModel(self.treatments_model)
         self.treatments_model.setFilter(f'treatments.person_id = {self.person_id}')
+        self.ui_person.tv_treatment.setColumnHidden(0, True)
+        self.ui_person.tv_treatment.setColumnHidden(1, True)
+        self.ui_person.tv_treatment.setColumnHidden(6, True)
 
         """Buttons bindings"""
         self.ui_person.btn_treatment_add.clicked.connect(self.add_treatment)
+        self.ui_person.btn_treatment_view.clicked.connect(self.view_epicrisis)
         self.ui_person.btn_treatment_save.clicked.connect(self.treatments_model.submitAll)
         self.ui_person.btn_treatment_cancel.clicked.connect(self.treatments_model.revertAll)
         self.ui_person.btn_treatment_delete.clicked.connect(self.delete_treatment)
@@ -134,6 +138,9 @@ class PersonWindow(QDialog):
         record = self.treatments_model.record()
         record.setValue(1, self.person_id)
         self.treatments_model.insertRecord(self.treatments_model.rowCount(), record)
+
+    def view_epicrisis(self):
+        pass
 
     def delete_treatment(self):
         self.treatments_model.removeRow(self.ui_person.tv_treatment.currentIndex().row())
@@ -147,6 +154,8 @@ class PersonWindow(QDialog):
     def set_vacation_table(self):
         self.vacations_model = VacationsModel()
         self.ui_person.tv_vacation.setModel(self.vacations_model)
+        self.ui_person.tv_vacation.setColumnHidden(0, True)
+        self.ui_person.tv_vacation.setColumnHidden(1, True)
         self.vacations_model.setFilter(f'vacations.person_id = {self.person_id}')
         self.ui_person.tv_vacation.setItemDelegate(QSqlRelationalDelegate(self))
 
@@ -173,6 +182,9 @@ class PersonWindow(QDialog):
     def set_orders_table(self):
         self.orders_person_model = OrdersPersonModel(self.person_id)
         self.ui_person.tv_orders.setModel(self.orders_person_model)
+        self.ui_person.tv_orders.setColumnHidden(0, True)
+        self.ui_person.tv_orders.setColumnHidden(5, True)
+        self.ui_person.tv_orders.setColumnHidden(6, True)
 
         """
         Military ID section
